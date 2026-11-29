@@ -154,50 +154,11 @@
       }
     ],
     "totalPRs": 6,
-    "fetchedAt": "2026-11-28T22:53:35.198Z"
+    "fetchedAt": "2026-11-29T23:14:49.049Z"
   },
   "activity": {
     "totalContributions": 1052,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-11-23",
-            "contributionCount": 0,
-            "intensity": 0
-          },
-          {
-            "date": "2025-11-24",
-            "contributionCount": 2,
-            "intensity": 1
-          },
-          {
-            "date": "2025-11-25",
-            "contributionCount": 3,
-            "intensity": 1
-          },
-          {
-            "date": "2025-11-26",
-            "contributionCount": 1,
-            "intensity": 1
-          },
-          {
-            "date": "2025-11-27",
-            "contributionCount": 0,
-            "intensity": 0
-          },
-          {
-            "date": "2025-11-28",
-            "contributionCount": 0,
-            "intensity": 0
-          },
-          {
-            "date": "2025-11-29",
-            "contributionCount": 10,
-            "intensity": 2
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -2225,10 +2186,19 @@
             "intensity": 0
           }
         ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-11-29",
+            "contributionCount": 0,
+            "intensity": 0
+          }
+        ]
       }
     ],
     "longestStreak": 23,
-    "fetchedAt": "2026-11-28T22:53:30.286Z"
+    "fetchedAt": "2026-11-29T23:14:44.367Z"
   },
-  "generatedAt": "2026-11-28T22:53:35.198Z"
+  "generatedAt": "2026-11-29T23:14:49.049Z"
 }
