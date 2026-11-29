@@ -204,7 +204,7 @@
     },
     {
       "name": "Yorushika",
-      "playcount": 30,
+      "playcount": 29,
       "url": "https://www.last.fm/music/Yorushika",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
@@ -222,13 +222,13 @@
     },
     {
       "name": "MARUMOCHI from HoneyWorks",
-      "playcount": 19,
+      "playcount": 18,
       "url": "https://www.last.fm/music/MARUMOCHI+from+HoneyWorks",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
     {
       "name": "YOASOBI",
-      "playcount": 16,
+      "playcount": 15,
       "url": "https://www.last.fm/music/YOASOBI",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
@@ -251,9 +251,9 @@
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
     {
-      "name": "yihuik苡慧",
-      "playcount": 11,
-      "url": "https://www.last.fm/music/yihuik%E8%8B%A1%E6%85%A7",
+      "name": "攬佬SKAI ISYOURGOD",
+      "playcount": 10,
+      "url": "https://www.last.fm/music/%E6%94%AC%E4%BD%ACSKAI+ISYOURGOD",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     }
   ],
@@ -287,13 +287,6 @@
       "playcount": 8
     },
     {
-      "name": "热恋冰淇淋",
-      "artist": "yihuik苡慧",
-      "url": "https://www.last.fm/music/yihuik%E8%8B%A1%E6%85%A7/_/%E7%83%AD%E6%81%8B%E5%86%B0%E6%B7%87%E6%B7%8B",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-      "playcount": 8
-    },
-    {
       "name": "ひまわりの約束 - Himawari No Yakusoku",
       "artist": "Motohiro Hata",
       "url": "https://www.last.fm/music/Motohiro+Hata/_/%E3%81%B2%E3%81%BE%E3%82%8F%E3%82%8A%E3%81%AE%E7%B4%84%E6%9D%9F+-+Himawari+No+Yakusoku",
@@ -315,6 +308,13 @@
       "playcount": 7
     },
     {
+      "name": "热恋冰淇淋",
+      "artist": "yihuik苡慧",
+      "url": "https://www.last.fm/music/yihuik%E8%8B%A1%E6%85%A7/_/%E7%83%AD%E6%81%8B%E5%86%B0%E6%B7%87%E6%B7%8B",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "playcount": 7
+    },
+    {
       "name": "Aria (feat. Nenne)",
       "artist": "*LUNA",
       "url": "https://www.last.fm/music/*LUNA/_/Aria+(feat.+Nenne)",
@@ -329,5 +329,5 @@
       "playcount": 6
     }
   ],
-  "fetchedAt": "2026-11-28T01:44:53.539Z"
+  "fetchedAt": "2026-11-29T00:11:01.192Z"
 }
