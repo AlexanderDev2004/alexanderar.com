@@ -198,13 +198,13 @@
   "topArtists": [
     {
       "name": "*LUNA",
-      "playcount": 85,
+      "playcount": 80,
       "url": "https://www.last.fm/music/*LUNA",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
     {
       "name": "Yorushika",
-      "playcount": 29,
+      "playcount": 23,
       "url": "https://www.last.fm/music/Yorushika",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
@@ -215,14 +215,8 @@
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
     {
-      "name": "The Weeknd",
-      "playcount": 20,
-      "url": "https://www.last.fm/music/The+Weeknd",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
-    },
-    {
       "name": "MARUMOCHI from HoneyWorks",
-      "playcount": 18,
+      "playcount": 17,
       "url": "https://www.last.fm/music/MARUMOCHI+from+HoneyWorks",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
@@ -245,8 +239,14 @@
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
     {
-      "name": "One Direction",
+      "name": "The Weeknd",
       "playcount": 11,
+      "url": "https://www.last.fm/music/The+Weeknd",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
+    },
+    {
+      "name": "One Direction",
+      "playcount": 10,
       "url": "https://www.last.fm/music/One+Direction",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
@@ -273,46 +273,11 @@
       "playcount": 10
     },
     {
-      "name": "Make-up Shadow",
-      "artist": "Yorushika",
-      "url": "https://www.last.fm/music/Yorushika/_/Make-up+Shadow",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-      "playcount": 9
-    },
-    {
       "name": "Find Me (feat. Hina)",
       "artist": "*LUNA",
       "url": "https://www.last.fm/music/*LUNA/_/Find+Me+(feat.+Hina)",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
       "playcount": 8
-    },
-    {
-      "name": "ひまわりの約束 - Himawari No Yakusoku",
-      "artist": "Motohiro Hata",
-      "url": "https://www.last.fm/music/Motohiro+Hata/_/%E3%81%B2%E3%81%BE%E3%82%8F%E3%82%8A%E3%81%AE%E7%B4%84%E6%9D%9F+-+Himawari+No+Yakusoku",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-      "playcount": 7
-    },
-    {
-      "name": "Night Changes",
-      "artist": "One Direction",
-      "url": "https://www.last.fm/music/One+Direction/_/Night+Changes",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-      "playcount": 7
-    },
-    {
-      "name": "花の塔 - Tower of Flower",
-      "artist": "Sayuri",
-      "url": "https://www.last.fm/music/Sayuri/_/%E8%8A%B1%E3%81%AE%E5%A1%94+-+Tower+of+Flower",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-      "playcount": 7
-    },
-    {
-      "name": "热恋冰淇淋",
-      "artist": "yihuik苡慧",
-      "url": "https://www.last.fm/music/yihuik%E8%8B%A1%E6%85%A7/_/%E7%83%AD%E6%81%8B%E5%86%B0%E6%B7%87%E6%B7%8B",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-      "playcount": 7
     },
     {
       "name": "Aria (feat. Nenne)",
@@ -322,12 +287,47 @@
       "playcount": 6
     },
     {
-      "name": "Unveil (feat. Nenne)",
+      "name": "イグニッション - Ignition (feat. Yuaru & Nenne)",
       "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/Unveil+(feat.+Nenne)",
+      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%82%B0%E3%83%8B%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3+-+Ignition+(feat.+Yuaru+&+Nenne)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "playcount": 6
+    },
+    {
+      "name": "supernatural",
+      "artist": "Ariana Grande",
+      "url": "https://www.last.fm/music/Ariana+Grande/_/supernatural",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "playcount": 6
+    },
+    {
+      "name": "カラカラ - Karakara",
+      "artist": "kessoku band",
+      "url": "https://www.last.fm/music/kessoku+band/_/%E3%82%AB%E3%83%A9%E3%82%AB%E3%83%A9+-+Karakara",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "playcount": 6
+    },
+    {
+      "name": "インフェルノ - Inferno",
+      "artist": "Mrs. GREEN APPLE",
+      "url": "https://www.last.fm/music/Mrs.+GREEN+APPLE/_/%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A7%E3%83%AB%E3%83%8E+-+Inferno",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "playcount": 6
+    },
+    {
+      "name": "Night Changes",
+      "artist": "One Direction",
+      "url": "https://www.last.fm/music/One+Direction/_/Night+Changes",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
+      "playcount": 6
+    },
+    {
+      "name": "Dream Lantern",
+      "artist": "RADWIMPS",
+      "url": "https://www.last.fm/music/RADWIMPS/_/Dream+Lantern",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
       "playcount": 6
     }
   ],
-  "fetchedAt": "2026-11-29T00:11:01.192Z"
+  "fetchedAt": "2026-11-30T01:00:12.599Z"
 }
