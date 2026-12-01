@@ -2,6 +2,28 @@
   "username": "Alexander_110",
   "recent": [
     {
+      "name": "If Summer is calling us",
+      "artist": "♫Original Songs",
+      "url": "https://www.last.fm/music/%E2%99%ABOriginal+Songs/_/If+Summer+is+calling+us",
+      "date": 1796015606000,
+      "nowPlaying": false
+    },
+    {
+      "name": "フローズン",
+      "artist": "True",
+      "url": "https://www.last.fm/music/True/_/%E3%83%95%E3%83%AD%E3%83%BC%E3%82%BA%E3%83%B3",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/70dcd0dbf3dc509f472349b32cc41b6b.jpg",
+      "date": 1796015278000,
+      "nowPlaying": false
+    },
+    {
+      "name": "ほめてよ、ほまれ／宇田川ほまれ",
+      "artist": "MARUMOCHI from HoneyWorks",
+      "url": "https://www.last.fm/music/MARUMOCHI+from+HoneyWorks/_/%E3%81%BB%E3%82%81%E3%81%A6%E3%82%88%E3%80%81%E3%81%BB%E3%81%BE%E3%82%8C%EF%BC%8F%E5%AE%87%E7%94%B0%E5%B7%9D%E3%81%BB%E3%81%BE%E3%82%8C",
+      "date": 1796014800000,
+      "nowPlaying": false
+    },
+    {
       "name": "わがまま。 - Selfish",
       "artist": "YUIKA",
       "url": "https://www.last.fm/music/YUIKA/_/%E3%82%8F%E3%81%8C%E3%81%BE%E3%81%BE%E3%80%82+-+Selfish",
@@ -169,30 +191,6 @@
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
       "date": 1795424286000,
       "nowPlaying": false
-    },
-    {
-      "name": "螺旋 - RASEN - Acoustic Ver. - - RASEN Acoustic Ver",
-      "artist": "9Lana",
-      "url": "https://www.last.fm/music/9Lana/_/%E8%9E%BA%E6%97%8B+-+RASEN+-+Acoustic+Ver.+-+-+RASEN+Acoustic+Ver",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0ba9b2c5f1489c9e1833abb13171d72e.jpg",
-      "date": 1795423537000,
-      "nowPlaying": false
-    },
-    {
-      "name": "ギターと孤独と蒼い惑星 - Guitar, Loneliness and Blue Planet",
-      "artist": "kessoku band",
-      "url": "https://www.last.fm/music/kessoku+band/_/%E3%82%AE%E3%82%BF%E3%83%BC%E3%81%A8%E5%AD%A4%E7%8B%AC%E3%81%A8%E8%92%BC%E3%81%84%E6%83%91%E6%98%9F+-+Guitar,+Loneliness+and+Blue+Planet",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/9e4c0f751ef7dc62c9622c122dea0187.jpg",
-      "date": 1795423308000,
-      "nowPlaying": false
-    },
-    {
-      "name": "あの夏は死なない - AnoNatsuWaShinanai (feat. NENNE)",
-      "artist": "Nao",
-      "url": "https://www.last.fm/music/Nao/_/%E3%81%82%E3%81%AE%E5%A4%8F%E3%81%AF%E6%AD%BB%E3%81%AA%E3%81%AA%E3%81%84+-+AnoNatsuWaShinanai+(feat.+NENNE)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png",
-      "date": 1795423040000,
-      "nowPlaying": false
     }
   ],
   "topArtists": [
@@ -216,7 +214,7 @@
     },
     {
       "name": "MARUMOCHI from HoneyWorks",
-      "playcount": 17,
+      "playcount": 18,
       "url": "https://www.last.fm/music/MARUMOCHI+from+HoneyWorks",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2a96cbd8b46e442fc41c2b86b821562f.png"
     },
@@ -329,5 +327,5 @@
       "playcount": 6
     }
   ],
-  "fetchedAt": "2026-11-30T01:00:12.599Z"
+  "fetchedAt": "2026-12-01T08:48:13.006Z"
 }
