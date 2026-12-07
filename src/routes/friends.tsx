@@ -1,6 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { FriendsNetwork } from '../components/FriendsNetwork'
-import { contacts } from '../data/contact'
 import { friends } from '../data/friends'
 import { seo } from '../lib/seo'
 import { Icon } from '../components/Icon'
@@ -18,9 +17,6 @@ export const Route = createFileRoute('/friends')({
 
 function FriendsPage() {
   const count = String(friends.length).padStart(2, '0')
-  const emailHref =
-    contacts.find((contact) => contact.id === 'email')?.href ??
-    'mailto:alexanderagungraya08@gmail.com'
 
   return (
     <div className="wrap friends-page">
@@ -54,14 +50,6 @@ function FriendsPage() {
         </div>
 
         <FriendsNetwork />
-
-        <p className="friends-note">
-          <span>Want your node on this map?</span>
-          <a href={emailHref} target="_blank" rel="noopener noreferrer">
-            Say hello
-          </a>
-          <span aria-hidden="true">→</span>
-        </p>
       </section>
     </div>
   )

@@ -3213,26 +3213,6 @@ details[open] .chev {
 .friends-map-hint { right: 22px; }
 .friends-map-coord { left: 22px; }
 
-.friends-note {
-  margin-top: 22px;
-  font-size: 13px;
-  color: var(--body-muted);
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-.friends-note a {
-  color: var(--green-ink);
-  border-bottom: 2px solid var(--green-bright);
-  padding-bottom: 1px;
-  transition: border-color 0.18s ease, color 0.18s ease;
-}
-.friends-note a:hover {
-  color: var(--sage-deep);
-  border-bottom-color: var(--sage);
-}
-
 @keyframes friends-node-in {
   from { opacity: 0; transform: translate(-50%, -50%) scale(0.82); }
   to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
