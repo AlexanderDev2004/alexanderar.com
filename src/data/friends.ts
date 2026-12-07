@@ -34,8 +34,8 @@ export const friends: Friend[] = [
   {
     id: 'khalid',
     name: 'Khalid',
-    url: 'https://finny.pages.dev/',
-    site: 'finny.pages.dev',
+    url: 'https://fiinnyy.my.id/',
+    site: 'fiinnyy.my.id',
     tone: 'blue',
     x: 71,
     y: 27,
