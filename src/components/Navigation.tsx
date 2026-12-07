@@ -8,6 +8,7 @@ const NAV_LINKS = [
   { to: '/blogs/', label: 'Blogs' },
   { to: '/music/', label: 'Music' },
   { to: '/uses/', label: 'Uses' },
+  { to: '/friends', label: 'Friends' },
 ] as const
 
 export function Navigation() {
