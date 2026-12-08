@@ -2,11 +2,40 @@
   "username": "Alexander_110",
   "recent": [
     {
-      "name": "YADEA",
-      "artist": "揽佬SKAI ISYOURGOD",
-      "url": "https://www.last.fm/music/%E6%8F%BD%E4%BD%ACSKAI+ISYOURGOD/_/YADEA",
+      "name": "Stop the Wedding!",
+      "artist": "Ashe",
+      "url": "https://www.last.fm/music/Ashe/_/Stop+the+Wedding!",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6a5470238d6180728a678b7a605b9b8d.png",
       "date": null,
       "nowPlaying": true
+    },
+    {
+      "name": "*Luna -タイムカプセル feat. ゆある＆ねんね",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/*Luna+-%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB+feat.+%E3%82%86%E3%81%82%E3%82%8B%EF%BC%86%E3%81%AD%E3%82%93%E3%81%AD",
+      "date": 1796710200000,
+      "nowPlaying": false
+    },
+    {
+      "name": "バッドエンドの映画は嫌いなんだ - I hate bad end movies (feat. Hatsune Miku)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/%E3%83%90%E3%83%83%E3%83%89%E3%82%A8%E3%83%B3%E3%83%89%E3%81%AE%E6%98%A0%E7%94%BB%E3%81%AF%E5%AB%8C%E3%81%84%E3%81%AA%E3%82%93%E3%81%A0+-+I+hate+bad+end+movies+(feat.+Hatsune+Miku)",
+      "date": 1796709960000,
+      "nowPlaying": false
+    },
+    {
+      "name": "夢遊病 - Dreamwalking",
+      "artist": "雨烏",
+      "url": "https://www.last.fm/music/%E9%9B%A8%E7%83%8F/_/%E5%A4%A2%E9%81%8A%E7%97%85+-+Dreamwalking",
+      "date": 1796709720000,
+      "nowPlaying": false
+    },
+    {
+      "name": "领导，教父 (feat. 离合)",
+      "artist": "揽佬SKAI ISYOURGOD",
+      "url": "https://www.last.fm/music/%E6%8F%BD%E4%BD%ACSKAI+ISYOURGOD/_/%E9%A2%86%E5%AF%BC%EF%BC%8C%E6%95%99%E7%88%B6+(feat.+%E7%A6%BB%E5%90%88)",
+      "date": 1796707680000,
+      "nowPlaying": false
     },
     {
       "name": "YADEA",
@@ -152,41 +181,12 @@
       "url": "https://www.last.fm/music/YUIKA/_/%E3%82%8F%E3%81%8C%E3%81%BE%E3%81%BE%E3%80%82+-+Selfish",
       "date": 1795685940000,
       "nowPlaying": false
-    },
-    {
-      "name": "すないぱー。 - Sniper",
-      "artist": "YUIKA",
-      "url": "https://www.last.fm/music/YUIKA/_/%E3%81%99%E3%81%AA%E3%81%84%E3%81%B1%E3%83%BC%E3%80%82+-+Sniper",
-      "date": 1795685760000,
-      "nowPlaying": false
-    },
-    {
-      "name": "紺色に憧れて - Longing for navy blue",
-      "artist": "YUIKA",
-      "url": "https://www.last.fm/music/YUIKA/_/%E7%B4%BA%E8%89%B2%E3%81%AB%E6%86%A7%E3%82%8C%E3%81%A6+-+Longing+for+navy+blue",
-      "date": 1795685520000,
-      "nowPlaying": false
-    },
-    {
-      "name": "螺旋 - RASEN - Acoustic Ver. - - RASEN Acoustic Ver",
-      "artist": "9Lana",
-      "url": "https://www.last.fm/music/9Lana/_/%E8%9E%BA%E6%97%8B+-+RASEN+-+Acoustic+Ver.+-+-+RASEN+Acoustic+Ver",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/0ba9b2c5f1489c9e1833abb13171d72e.jpg",
-      "date": 1795685280000,
-      "nowPlaying": false
-    },
-    {
-      "name": "ある男 - A Man",
-      "artist": "Ahub",
-      "url": "https://www.last.fm/music/Ahub/_/%E3%81%82%E3%82%8B%E7%94%B7+-+A+Man",
-      "date": 1795685100000,
-      "nowPlaying": false
     }
   ],
   "topArtists": [
     {
       "name": "*LUNA",
-      "playcount": 53,
+      "playcount": 55,
       "url": "https://www.last.fm/music/*LUNA"
     },
     {
@@ -297,6 +297,6 @@
       "playcount": 5
     }
   ],
-  "fetchedAt": "2026-12-08T05:38:21.234Z",
+  "fetchedAt": "2026-12-08T06:19:29.731Z",
   "source": "rss"
 }
