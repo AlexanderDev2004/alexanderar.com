@@ -15,6 +15,7 @@
 const LASTFM_API = 'https://ws.audioscrobbler.com/2.0/';
 const USERNAME = 'Alexander_110';
 const CACHE_TTL = 25; // seconds at the edge
+const USER_AGENT = 'alexanderar.com/1.0 (+https://alexanderar.com)';
 
 function imageOf(images) {
   const last = Array.isArray(images) ? images[images.length - 1] : null;
@@ -55,9 +56,30 @@ async function lastfmCall(env, method, params) {
     format: 'json',
     ...params,
   });
-  const res = await fetch(`${LASTFM_API}?${qs}`);
-  if (!res.ok) throw new Error(`${method} -> HTTP ${res.status}`);
-  const json = await res.json();
+  const res = await fetch(`${LASTFM_API}?${qs}`, {
+    headers: {
+      accept: 'application/json',
+      'user-agent': USER_AGENT,
+    },
+  });
+  const text = await res.text();
+
+  let json = null;
+  try {
+    json = JSON.parse(text);
+  } catch {
+    // Keep the raw body for the error below when Last.fm returns non-JSON.
+  }
+
+  if (!res.ok) {
+    const detail = json?.error
+      ? ` (Last.fm ${json.error}: ${json.message ?? 'unknown error'})`
+      : text
+        ? `: ${text.slice(0, 180)}`
+        : '';
+    throw new Error(`${method} -> HTTP ${res.status}${detail}`);
+  }
+  if (!json) throw new Error(`${method} -> invalid JSON response`);
   if (json.error) throw new Error(`${method} -> Last.fm error ${json.error}: ${json.message}`);
   return json;
 }

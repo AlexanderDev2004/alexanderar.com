@@ -1,11 +1,15 @@
 // Build-time Last.fm snapshot — same contract as fetch-github.mjs.
 // Runs on every build and nightly via .github/workflows/refresh-lastfm.yml.
-// Never fails the build: with no LASTFM_API_KEY (or on any API error) it
-// keeps the previous src/data/music.json untouched.
+// Never fails the build: with no LASTFM_API_KEY (or when every API call fails)
+// it keeps the previous src/data/music.json untouched.
+//
+// The refresh workflow sets LASTFM_STRICT=1 so a broken API key fails the job
+// instead of silently committing an unchanged snapshot with a new timestamp.
 //
 //   LASTFM_API_KEY  — required to fetch (create a free one at
 //                     https://www.last.fm/api/account/create)
 //   LASTFM_USERNAME — defaults to Alexander_110
+//   LASTFM_STRICT   — set to 1 to exit non-zero when nothing could be fetched
 
 import { writeFileSync, readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -16,7 +20,9 @@ const outPath = join(root, 'src', 'data', 'music.json');
 
 const USERNAME = process.env.LASTFM_USERNAME ?? 'Alexander_110';
 const API_KEY = process.env.LASTFM_API_KEY ?? '';
+const STRICT = process.env.LASTFM_STRICT === '1';
 const API = 'https://ws.audioscrobbler.com/2.0/';
+const USER_AGENT = 'alexanderar.com/1.0 (+https://alexanderar.com)';
 
 let previous = null;
 if (existsSync(outPath)) {
@@ -28,15 +34,41 @@ if (existsSync(outPath)) {
 }
 
 if (!API_KEY) {
-  console.warn('[lastfm] LASTFM_API_KEY not set — keeping the previous music.json.');
+  const message = '[lastfm] LASTFM_API_KEY not set — keeping the previous music.json.';
+  if (STRICT) {
+    console.error(message);
+    process.exit(1);
+  }
+  console.warn(message);
   process.exit(0);
 }
 
 async function callApi(method, params) {
   const qs = new URLSearchParams({ method, user: USERNAME, api_key: API_KEY, format: 'json', ...params });
-  const res = await fetch(`${API}?${qs}`);
-  if (!res.ok) throw new Error(`${method} -> HTTP ${res.status}`);
-  const json = await res.json();
+  const res = await fetch(`${API}?${qs}`, {
+    headers: {
+      accept: 'application/json',
+      'user-agent': USER_AGENT,
+    },
+  });
+  const text = await res.text();
+
+  let json = null;
+  try {
+    json = JSON.parse(text);
+  } catch {
+    // Last.fm can answer with a non-JSON error page when a request is blocked.
+  }
+
+  if (!res.ok) {
+    const detail = json?.error
+      ? ` (Last.fm ${json.error}: ${json.message ?? 'unknown error'})`
+      : text
+        ? `: ${text.slice(0, 180)}`
+        : '';
+    throw new Error(`${method} -> HTTP ${res.status}${detail}`);
+  }
+  if (!json) throw new Error(`${method} -> invalid JSON response`);
   if (json.error) throw new Error(`${method} -> Last.fm error ${json.error}: ${json.message}`);
   return json;
 }
@@ -72,40 +104,72 @@ function mapTopTrack(t) {
   };
 }
 
-async function fetchSnapshot() {
-  const [recent, artists, tracks] = await Promise.all([
-    callApi('user.getRecentTracks', { limit: '25' }).then((j) => (j.recenttracks?.track ?? []).map(mapTrack)),
-    callApi('user.getTopArtists', { period: '1month', limit: '10' }).then((j) =>
-      (j.topartists?.artist ?? []).map(mapArtist),
-    ),
-    callApi('user.getTopTracks', { period: '1month', limit: '10' }).then((j) =>
-      (j.toptracks?.track ?? []).map(mapTopTrack),
-    ),
-  ]);
-  return { recent, topArtists: artists, topTracks: tracks };
+async function getSection(label, fetcher, fallback) {
+  try {
+    return { ok: true, value: await fetcher() };
+  } catch (err) {
+    console.warn(`[lastfm] ${label} failed: ${String(err)}`);
+    return { ok: false, value: fallback };
+  }
 }
 
-let snapshotData = null;
-try {
-  snapshotData = await fetchSnapshot();
-} catch (err) {
-  console.warn('[lastfm] fetch failed, keeping the previous music.json:', String(err));
+const fallback = {
+  recent: previous?.recent ?? [],
+  topArtists: previous?.topArtists ?? [],
+  topTracks: previous?.topTracks ?? [],
+};
+
+const [recent, artists, tracks] = await Promise.all([
+  getSection(
+    'user.getRecentTracks',
+    () =>
+      callApi('user.getRecentTracks', { limit: '25' }).then((j) =>
+        (j.recenttracks?.track ?? []).map(mapTrack),
+      ),
+    fallback.recent,
+  ),
+  getSection(
+    'user.getTopArtists',
+    () =>
+      callApi('user.getTopArtists', { period: '1month', limit: '10' }).then((j) =>
+        (j.topartists?.artist ?? []).map(mapArtist),
+      ),
+    fallback.topArtists,
+  ),
+  getSection(
+    'user.getTopTracks',
+    () =>
+      callApi('user.getTopTracks', { period: '1month', limit: '10' }).then((j) =>
+        (j.toptracks?.track ?? []).map(mapTopTrack),
+      ),
+    fallback.topTracks,
+  ),
+]);
+
+const anyFetched = recent.ok || artists.ok || tracks.ok;
+
+if (!anyFetched) {
+  const message = '[lastfm] all endpoints failed — keeping the previous music.json unchanged.';
+  if (STRICT) {
+    console.error(message);
+    process.exit(1);
+  }
+  console.warn(message);
+  process.exit(0);
 }
 
 const snapshot = {
   username: USERNAME,
-  // Keep the previous data when offline so the page never flashes empty.
-  ...(snapshotData ?? {
-    recent: previous?.recent ?? [],
-    topArtists: previous?.topArtists ?? [],
-    topTracks: previous?.topTracks ?? [],
-  }),
+  recent: recent.value,
+  topArtists: artists.value,
+  topTracks: tracks.value,
   fetchedAt: new Date().toISOString(),
 };
 
 mkdirSync(dirname(outPath), { recursive: true });
 writeFileSync(outPath, JSON.stringify(snapshot, null, 2) + '\n');
+
 console.log(
-  `[lastfm] snapshot written: ${snapshot.recent.length} recent, ${snapshot.topArtists.length} top artists` +
-    (snapshotData ? '' : ' (kept previous — fetch failed)'),
+  `[lastfm] snapshot written: ${snapshot.recent.length} recent, ${snapshot.topArtists.length} top artists, ${snapshot.topTracks.length} top tracks` +
+    (recent.ok && artists.ok && tracks.ok ? '' : ' (partial — kept previous for failed sections)'),
 );

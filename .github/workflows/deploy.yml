@@ -21,6 +21,7 @@ jobs:
         run: bun run build
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
 
       - name: Sync Last.fm API key (Worker secret for /api/lastfm)
         env:

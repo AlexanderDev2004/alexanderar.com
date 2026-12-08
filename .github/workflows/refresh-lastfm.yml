@@ -31,6 +31,7 @@ jobs:
         env:
           LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
           LASTFM_USERNAME: Alexander_110
+          LASTFM_STRICT: '1'
 
       - name: Commit snapshot if changed
         run: |
