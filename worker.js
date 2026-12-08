@@ -12,6 +12,8 @@
 // for 45s, so every visitor polling every minute still costs Last.fm ~1
 // request per minute in total — not one per visitor.
 
+import { fetchFallbackSnapshot } from './src/lib/lastfm-fallback.mjs';
+
 const LASTFM_API = 'https://ws.audioscrobbler.com/2.0/';
 const USERNAME = 'Alexander_110';
 const CACHE_TTL = 25; // seconds at the edge
@@ -94,7 +96,7 @@ async function buildSnapshot(env) {
       (j.toptracks?.track ?? []).map(mapTopTrack),
     ),
   ]);
-  return { username: USERNAME, recent, topArtists: artists, topTracks: tracks, fetchedAt: new Date().toISOString() };
+  return { username: USERNAME, recent, topArtists: artists, topTracks: tracks, fetchedAt: new Date().toISOString(), source: 'api' };
 }
 
 function jsonResponse(body, status, extraHeaders = {}) {
@@ -124,24 +126,43 @@ export default {
     }
 
     if (url.pathname === '/api/lastfm') {
-      if (!env.LASTFM_API_KEY) {
-        return jsonResponse({ error: 'LASTFM_API_KEY is not configured on this worker' }, 503);
-      }
-
-      // Edge cache: one shared JSON per 45s regardless of visitor count.
+      // Edge cache: one shared JSON per CACHE_TTL seconds regardless of visitor count.
       const cache = caches.default;
       const cached = await cache.match(request);
       if (cached) return cached;
 
-      try {
-        const snapshot = await buildSnapshot(env);
-        const res = jsonResponse(snapshot, 200, { 'cache-control': `public, max-age=${CACHE_TTL}` });
-        ctx.waitUntil(cache.put(request, res.clone()));
-        return res;
-      } catch (err) {
-        // Serve a stale-but-useful error; the page keeps its build snapshot.
-        return jsonResponse({ error: String(err) }, 502);
+      let snapshot = null;
+      let primaryError = null;
+
+      if (env.LASTFM_API_KEY) {
+        try {
+          snapshot = await buildSnapshot(env);
+        } catch (err) {
+          primaryError = err;
+        }
+      } else {
+        primaryError = new Error('LASTFM_API_KEY is not configured on this worker');
       }
+
+      if (!snapshot) {
+        try {
+          console.warn('[lastfm] official API failed, trying public RSS fallback:', String(primaryError));
+          snapshot = {
+            username: USERNAME,
+            ...(await fetchFallbackSnapshot(USERNAME)),
+            fetchedAt: new Date().toISOString(),
+          };
+        } catch (fallbackError) {
+          return jsonResponse(
+            { error: String(primaryError), fallbackError: String(fallbackError) },
+            502,
+          );
+        }
+      }
+
+      const res = jsonResponse(snapshot, 200, { 'cache-control': `public, max-age=${CACHE_TTL}` });
+      ctx.waitUntil(cache.put(request, res.clone()));
+      return res;
     }
 
     // Everything else falls through to the static assets (incl. the 404 page).

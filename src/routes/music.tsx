@@ -61,6 +61,7 @@ const data = music as {
   topArtists: Artist[]
   topTracks: TopTrack[]
   fetchedAt: string
+  source?: 'api' | 'rss'
 }
 
 type Snapshot = typeof data
@@ -180,7 +181,7 @@ function useLiveSnapshot(): { snap: Snapshot; isLive: boolean; firstLoad: boolea
 
 function MusicPage() {
   const { snap, isLive, firstLoad } = useLiveSnapshot()
-  const { recent, topArtists, topTracks, username, fetchedAt } = snap
+  const { recent, topArtists, topTracks, username, fetchedAt, source } = snap
   // Relative times are measured from the snapshot's own timestamp rather than
   // Date.now(): the server render and the hydration pass then produce the same
   // strings (Date.now() differs by seconds between them, which React reports
@@ -355,6 +356,7 @@ function MusicPage() {
           timeZone: 'UTC',
         })}
         {isLive ? ' · live, refreshes every 30s' : ''}
+        {source === 'rss' ? ' · via public Last.fm RSS' : ''}
       </p>
     </div>
   )
