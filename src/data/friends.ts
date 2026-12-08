@@ -1,4 +1,4 @@
-export type FriendTone = 'sage' | 'blue' | 'lavender' | 'blush' | 'tan'
+export type FriendTone = 'sage' | 'blue' | 'lavender' | 'blush' | 'tan' | 'peach'
 export type FriendSize = 'lg' | 'md' | 'sm'
 
 export interface Friend {
@@ -70,5 +70,15 @@ export const friends: Friend[] = [
     x: 16,
     y: 42,
     size: 'sm',
+  },
+  {
+    id: 'dicha',
+    name: 'Dicha',
+    url: 'https://elianiva.com/',
+    site: 'elianiva.com',
+    tone: 'peach',
+    x: 18,
+    y: 74,
+    size: 'md',
   },
 ]
