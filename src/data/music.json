@@ -2,12 +2,36 @@
   "username": "Alexander_110",
   "recent": [
     {
-      "name": "Stop the Wedding!",
-      "artist": "Ashe",
-      "url": "https://www.last.fm/music/Ashe/_/Stop+the+Wedding!",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6a5470238d6180728a678b7a605b9b8d.png",
-      "date": null,
-      "nowPlaying": true
+      "name": "BAD",
+      "artist": "ATEEZ",
+      "url": "https://www.last.fm/music/ATEEZ/_/BAD",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/2bed5d332ca5f754cfe56c5acd809ec8.jpg",
+      "date": 1796710980000,
+      "nowPlaying": false
+    },
+    {
+      "name": "You & 合図 - You & aIzu",
+      "artist": "Otonose Kanade",
+      "url": "https://www.last.fm/music/Otonose+Kanade/_/You+&+%E5%90%88%E5%9B%B3+-+You+&+aIzu",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/2de11aa725adcd0c2ccef8535e70da05.jpg",
+      "date": 1796710800000,
+      "nowPlaying": false
+    },
+    {
+      "name": "Voyaging Star's Farewell",
+      "artist": "Wuthering Waves",
+      "url": "https://www.last.fm/music/Wuthering+Waves/_/Voyaging+Star%27s+Farewell",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/64dfdfdb485e098500973674418b5afb.jpg",
+      "date": 1796710620000,
+      "nowPlaying": false
+    },
+    {
+      "name": "Find Me (feat. Hina)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/Find+Me+(feat.+Hina)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/8b816799101589805c91360847a6c492.jpg",
+      "date": 1796710380000,
+      "nowPlaying": false
     },
     {
       "name": "*Luna -タイムカプセル feat. ゆある＆ねんね",
@@ -159,34 +183,12 @@
       "url": "https://www.last.fm/music/%E2%99%ABOriginal+Songs/_/If+Summer+is+calling+us",
       "date": 1796015580000,
       "nowPlaying": false
-    },
-    {
-      "name": "フローズン",
-      "artist": "True",
-      "url": "https://www.last.fm/music/True/_/%E3%83%95%E3%83%AD%E3%83%BC%E3%82%BA%E3%83%B3",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/70dcd0dbf3dc509f472349b32cc41b6b.jpg",
-      "date": 1796015220000,
-      "nowPlaying": false
-    },
-    {
-      "name": "ほめてよ、ほまれ／宇田川ほまれ",
-      "artist": "MARUMOCHI from HoneyWorks",
-      "url": "https://www.last.fm/music/MARUMOCHI+from+HoneyWorks/_/%E3%81%BB%E3%82%81%E3%81%A6%E3%82%88%E3%80%81%E3%81%BB%E3%81%BE%E3%82%8C%EF%BC%8F%E5%AE%87%E7%94%B0%E5%B7%9D%E3%81%BB%E3%81%BE%E3%82%8C",
-      "date": 1796014800000,
-      "nowPlaying": false
-    },
-    {
-      "name": "わがまま。 - Selfish",
-      "artist": "YUIKA",
-      "url": "https://www.last.fm/music/YUIKA/_/%E3%82%8F%E3%81%8C%E3%81%BE%E3%81%BE%E3%80%82+-+Selfish",
-      "date": 1795685940000,
-      "nowPlaying": false
     }
   ],
   "topArtists": [
     {
       "name": "*LUNA",
-      "playcount": 55,
+      "playcount": 56,
       "url": "https://www.last.fm/music/*LUNA"
     },
     {
@@ -249,6 +251,12 @@
       "playcount": 6
     },
     {
+      "name": "Find Me (feat. Hina)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/Find+Me+(feat.+Hina)",
+      "playcount": 6
+    },
+    {
       "name": "supernatural",
       "artist": "Ariana Grande",
       "url": "https://www.last.fm/music/Ariana+Grande/_/supernatural",
@@ -259,12 +267,6 @@
       "artist": "ヨルシカ",
       "url": "https://www.last.fm/music/%E3%83%A8%E3%83%AB%E3%82%B7%E3%82%AB/_/%E3%81%9F%E3%81%A0%E5%90%9B%E3%81%AB%E6%99%B4%E3%82%8C",
       "playcount": 6
-    },
-    {
-      "name": "Find Me (feat. Hina)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/Find+Me+(feat.+Hina)",
-      "playcount": 5
     },
     {
       "name": "革命道中 - On The Way",
@@ -297,6 +299,6 @@
       "playcount": 5
     }
   ],
-  "fetchedAt": "2026-12-08T06:19:29.731Z",
+  "fetchedAt": "2026-12-09T03:58:39.738Z",
   "source": "rss"
 }
