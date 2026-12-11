@@ -2,18 +2,35 @@
   "username": "Alexander_110",
   "recent": [
     {
-      "name": "Melody",
-      "artist": "MyGO!!!!!",
-      "url": "https://www.last.fm/music/MyGO!!!!!/_/Melody",
-      "date": 1796887740000,
+      "name": "热爱105°C的你",
+      "artist": "阿肆",
+      "url": "https://www.last.fm/music/%E9%98%BF%E8%82%86/_/%E7%83%AD%E7%88%B1105%C2%B0C%E7%9A%84%E4%BD%A0",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/e7d73256fe8eecb94dd506fb43846a47.jpg",
+      "date": 1796977860000,
       "nowPlaying": false
     },
     {
-      "name": "若月亮没来（若是月亮还没来）",
-      "artist": "王宇宙Leto",
-      "url": "https://www.last.fm/music/%E7%8E%8B%E5%AE%87%E5%AE%99Leto/_/%E8%8B%A5%E6%9C%88%E4%BA%AE%E6%B2%A1%E6%9D%A5%EF%BC%88%E8%8B%A5%E6%98%AF%E6%9C%88%E4%BA%AE%E8%BF%98%E6%B2%A1%E6%9D%A5%EF%BC%89",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/f5826c24a374b5d576e8a5bfc200fbcc.jpg",
-      "date": 1796887560000,
+      "name": "Jumping Machine (跳楼机)",
+      "artist": "LBI",
+      "url": "https://www.last.fm/music/LBI/_/Jumping+Machine+(%E8%B7%B3%E6%A5%BC%E6%9C%BA)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/f074dc1072e37d1a4193d9609f9091ec.jpg",
+      "date": 1796977680000,
+      "nowPlaying": false
+    },
+    {
+      "name": "我期待的不是雪 (而是有你的冬天)",
+      "artist": "张妙格",
+      "url": "https://www.last.fm/music/%E5%BC%A0%E5%A6%99%E6%A0%BC/_/%E6%88%91%E6%9C%9F%E5%BE%85%E7%9A%84%E4%B8%8D%E6%98%AF%E9%9B%AA+(%E8%80%8C%E6%98%AF%E6%9C%89%E4%BD%A0%E7%9A%84%E5%86%AC%E5%A4%A9)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/274d13276bdfe54daf7a21d2e75be847.png",
+      "date": 1796977500000,
+      "nowPlaying": false
+    },
+    {
+      "name": "白月光与朱砂痣",
+      "artist": "大籽",
+      "url": "https://www.last.fm/music/%E5%A4%A7%E7%B1%BD/_/%E7%99%BD%E6%9C%88%E5%85%89%E4%B8%8E%E6%9C%B1%E7%A0%82%E7%97%A3",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/8bd54baccf27556303e8591fd4c6a7e5.jpg",
+      "date": 1796977320000,
       "nowPlaying": false
     },
     {
@@ -21,167 +38,45 @@
       "artist": "張震嶽",
       "url": "https://www.last.fm/music/%E5%BC%B5%E9%9C%87%E5%B6%BD/_/%E5%86%8D%E8%A6%8B",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/92c7d6fcde404fa9cf5fc41b238b9a12.png",
-      "date": 1796887380000,
+      "date": 1796977080000,
       "nowPlaying": false
     },
     {
-      "name": "热爱105°C的你",
-      "artist": "阿肆",
-      "url": "https://www.last.fm/music/%E9%98%BF%E8%82%86/_/%E7%83%AD%E7%88%B1105%C2%B0C%E7%9A%84%E4%BD%A0",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/e7d73256fe8eecb94dd506fb43846a47.jpg",
-      "date": 1796887200000,
+      "name": "送别（《厨子戏子痞子》电影片尾曲）",
+      "artist": "朴树",
+      "url": "https://www.last.fm/music/%E6%9C%B4%E6%A0%91/_/%E9%80%81%E5%88%AB%EF%BC%88%E3%80%8A%E5%8E%A8%E5%AD%90%E6%88%8F%E5%AD%90%E7%97%9E%E5%AD%90%E3%80%8B%E7%94%B5%E5%BD%B1%E7%89%87%E5%B0%BE%E6%9B%B2%EF%BC%89",
+      "date": 1796976900000,
       "nowPlaying": false
     },
     {
-      "name": "热恋冰淇淋 (律动版)",
-      "artist": "yihuik苡慧",
-      "url": "https://www.last.fm/music/yihuik%E8%8B%A1%E6%85%A7/_/%E7%83%AD%E6%81%8B%E5%86%B0%E6%B7%87%E6%B7%8B+(%E5%BE%8B%E5%8A%A8%E7%89%88)",
-      "date": 1796887080000,
+      "name": "笑纳",
+      "artist": "花僮",
+      "url": "https://www.last.fm/music/%E8%8A%B1%E5%83%AE/_/%E7%AC%91%E7%BA%B3",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/98132b1ce8adf484a7e2e9539fc1faac.jpg",
+      "date": 1796976660000,
       "nowPlaying": false
     },
     {
-      "name": "ひまわりの約束 - Himawari No Yakusoku",
-      "artist": "Motohiro Hata",
-      "url": "https://www.last.fm/music/Motohiro+Hata/_/%E3%81%B2%E3%81%BE%E3%82%8F%E3%82%8A%E3%81%AE%E7%B4%84%E6%9D%9F+-+Himawari+No+Yakusoku",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/45419ce2dbe41f9ff86530966dddb702.jpg",
-      "date": 1796886780000,
+      "name": "檐下花飞过",
+      "artist": "王宇宙Leto",
+      "url": "https://www.last.fm/music/%E7%8E%8B%E5%AE%87%E5%AE%99Leto/_/%E6%AA%90%E4%B8%8B%E8%8A%B1%E9%A3%9E%E8%BF%87",
+      "date": 1796976420000,
       "nowPlaying": false
     },
     {
-      "name": "ひとひら - Hitohira",
-      "artist": "Motohiro Hata",
-      "url": "https://www.last.fm/music/Motohiro+Hata/_/%E3%81%B2%E3%81%A8%E3%81%B2%E3%82%89+-+Hitohira",
-      "date": 1796886540000,
+      "name": "爱是无畏的冒险",
+      "artist": "程今",
+      "url": "https://www.last.fm/music/%E7%A8%8B%E4%BB%8A/_/%E7%88%B1%E6%98%AF%E6%97%A0%E7%95%8F%E7%9A%84%E5%86%92%E9%99%A9",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/c8b99bbbf584baf44ee9280a5c9bbe5c.jpg",
+      "date": 1796976240000,
       "nowPlaying": false
     },
     {
-      "name": "青と夏 - Ao To Natsu",
-      "artist": "Mrs. GREEN APPLE",
-      "url": "https://www.last.fm/music/Mrs.+GREEN+APPLE/_/%E9%9D%92%E3%81%A8%E5%A4%8F+-+Ao+To+Natsu",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/427730fa301a558e05f0b21ac7b0d692.jpg",
-      "date": 1796886240000,
-      "nowPlaying": false
-    },
-    {
-      "name": "ひとひら - Hitohira",
-      "artist": "Motohiro Hata",
-      "url": "https://www.last.fm/music/Motohiro+Hata/_/%E3%81%B2%E3%81%A8%E3%81%B2%E3%82%89+-+Hitohira",
-      "date": 1796886000000,
-      "nowPlaying": false
-    },
-    {
-      "name": "99次我爱他",
-      "artist": "很美味",
-      "url": "https://www.last.fm/music/%E5%BE%88%E7%BE%8E%E5%91%B3/_/99%E6%AC%A1%E6%88%91%E7%88%B1%E4%BB%96",
-      "date": 1796884620000,
-      "nowPlaying": false
-    },
-    {
-      "name": "一路生花",
-      "artist": "温奕心",
-      "url": "https://www.last.fm/music/%E6%B8%A9%E5%A5%95%E5%BF%83/_/%E4%B8%80%E8%B7%AF%E7%94%9F%E8%8A%B1",
-      "date": 1796884320000,
-      "nowPlaying": false
-    },
-    {
-      "name": "Big Bad John",
-      "artist": "Geoff Castellucci",
-      "url": "https://www.last.fm/music/Geoff+Castellucci/_/Big+Bad+John",
-      "date": 1796884080000,
-      "nowPlaying": false
-    },
-    {
-      "name": "Take Me Home, Country Roads",
-      "artist": "John Denver",
-      "url": "https://www.last.fm/music/John+Denver/_/Take+Me+Home,+Country+Roads",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/c816eab1c72ee7a868d3338d5a61b9b2.jpg",
-      "date": 1796883900000,
-      "nowPlaying": false
-    },
-    {
-      "name": "DEMON'S SHOT",
-      "artist": "Aiobahn +81",
-      "url": "https://www.last.fm/music/Aiobahn+%252B81/_/DEMON%27S+SHOT",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/b9f976053ea0dde8546b57e8a1d6bc03.jpg",
-      "date": 1796883660000,
-      "nowPlaying": false
-    },
-    {
-      "name": "To God be the glory",
-      "artist": "Northern Baptist Association",
-      "url": "https://www.last.fm/music/Northern+Baptist+Association/_/To+God+be+the+glory",
-      "date": 1796883480000,
-      "nowPlaying": false
-    },
-    {
-      "name": "Migratory Echoes (ノクチル Ver.) - Migratory Echoes (noctchill Version)",
-      "artist": "noctchill",
-      "url": "https://www.last.fm/music/noctchill/_/Migratory+Echoes+(%E3%83%8E%E3%82%AF%E3%83%81%E3%83%AB+Ver.)+-+Migratory+Echoes+(noctchill+Version)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7ccabf00b9abbe7e963c31ec3328c543.jpg",
-      "date": 1796883180000,
-      "nowPlaying": false
-    },
-    {
-      "name": "ほめてよ、ほまれ - Praise me, Homare (feat. Homare Udagawa(CV:Miyu Tomita))",
-      "artist": "MARUMOCHI from HoneyWorks",
-      "url": "https://www.last.fm/music/MARUMOCHI+from+HoneyWorks/_/%E3%81%BB%E3%82%81%E3%81%A6%E3%82%88%E3%80%81%E3%81%BB%E3%81%BE%E3%82%8C+-+Praise+me,+Homare+(feat.+Homare+Udagawa(CV:Miyu+Tomita))",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/c0bc110c1b79e99dbd10f53836ee4ca2.jpg",
-      "date": 1796882940000,
-      "nowPlaying": false
-    },
-    {
-      "name": "花になって - Be a flower",
-      "artist": "Ryokuoushoku Shakai",
-      "url": "https://www.last.fm/music/Ryokuoushoku+Shakai/_/%E8%8A%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6+-+Be+a+flower",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/73836a47168d498079682e45c58ea77f.jpg",
-      "date": 1796882760000,
-      "nowPlaying": false
-    },
-    {
-      "name": "螺旋 - RASEN - Acoustic Ver. - - RASEN Acoustic Ver",
-      "artist": "9Lana",
-      "url": "https://www.last.fm/music/9Lana/_/%E8%9E%BA%E6%97%8B+-+RASEN+-+Acoustic+Ver.+-+-+RASEN+Acoustic+Ver",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/0ba9b2c5f1489c9e1833abb13171d72e.jpg",
-      "date": 1796882520000,
-      "nowPlaying": false
-    },
-    {
-      "name": "ある男 - A Man",
-      "artist": "Ahub",
-      "url": "https://www.last.fm/music/Ahub/_/%E3%81%82%E3%82%8B%E7%94%B7+-+A+Man",
-      "date": 1796882340000,
-      "nowPlaying": false
-    },
-    {
-      "name": "NO BATIDÃO",
-      "artist": "ZXKAI",
-      "url": "https://www.last.fm/music/ZXKAI/_/NO+BATID%C3%83O",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6d1b9245010f8986b5bbfbdb4513e9ce.jpg",
-      "date": 1796882280000,
-      "nowPlaying": false
-    },
-    {
-      "name": "Riders on the Storm (Fredwreck remix) (feat. The Doors)",
-      "artist": "Snoop Dogg",
-      "url": "https://www.last.fm/music/Snoop+Dogg/_/Riders+on+the+Storm+(Fredwreck+remix)+(feat.+The+Doors)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/fea6a21a690d4d473f8700e6317123ce.jpg",
-      "date": 1796881920000,
-      "nowPlaying": false
-    },
-    {
-      "name": "supernatural",
-      "artist": "Ariana Grande",
-      "url": "https://www.last.fm/music/Ariana+Grande/_/supernatural",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/c6ff75116b8acb013f46ce3f7e0c6760.jpg",
-      "date": 1796881740000,
-      "nowPlaying": false
-    },
-    {
-      "name": "ネコカブリーナ - Neko Kaburi-Na",
-      "artist": "Nekomata Okayu",
-      "url": "https://www.last.fm/music/Nekomata+Okayu/_/%E3%83%8D%E3%82%B3%E3%82%AB%E3%83%96%E3%83%AA%E3%83%BC%E3%83%8A+-+Neko+Kaburi-Na",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/4657ae0a9f675d7d1af0ab392765b231.jpg",
-      "date": 1796881560000,
+      "name": "若月亮没来（若是月亮还没来）",
+      "artist": "王宇宙Leto",
+      "url": "https://www.last.fm/music/%E7%8E%8B%E5%AE%87%E5%AE%99Leto/_/%E8%8B%A5%E6%9C%88%E4%BA%AE%E6%B2%A1%E6%9D%A5%EF%BC%88%E8%8B%A5%E6%98%AF%E6%9C%88%E4%BA%AE%E8%BF%98%E6%B2%A1%E6%9D%A5%EF%BC%89",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/f5826c24a374b5d576e8a5bfc200fbcc.jpg",
+      "date": 1796976060000,
       "nowPlaying": false
     },
     {
@@ -189,14 +84,125 @@
       "artist": "Tak",
       "url": "https://www.last.fm/music/Tak/_/PPPP+(feat.+Hatsune+Miku+&+Kasane+Teto)",
       "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/927a4cb87fe8f154f094708196727b80.png",
-      "date": 1796881380000,
+      "date": 1796975820000,
+      "nowPlaying": false
+    },
+    {
+      "name": "Find Me (feat. Hina)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/Find+Me+(feat.+Hina)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/8b816799101589805c91360847a6c492.jpg",
+      "date": 1796975520000,
+      "nowPlaying": false
+    },
+    {
+      "name": "BAD",
+      "artist": "ATEEZ",
+      "url": "https://www.last.fm/music/ATEEZ/_/BAD",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/2bed5d332ca5f754cfe56c5acd809ec8.jpg",
+      "date": 1796975340000,
+      "nowPlaying": false
+    },
+    {
+      "name": "咲き誇れ - The Bloom",
+      "artist": "YOASOBI",
+      "url": "https://www.last.fm/music/YOASOBI/_/%E5%92%B2%E3%81%8D%E8%AA%87%E3%82%8C+-+The+Bloom",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/6fbcad2a2f4f12c2ac6ad8e666dba51c.jpg",
+      "date": 1796975100000,
+      "nowPlaying": false
+    },
+    {
+      "name": "IRIS OUT",
+      "artist": "Kenshi Yonezu",
+      "url": "https://www.last.fm/music/Kenshi+Yonezu/_/IRIS+OUT",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/f0de0bebe59d8d767a6d92a195b81597.jpg",
+      "date": 1796974860000,
+      "nowPlaying": false
+    },
+    {
+      "name": "ある男 - A Man",
+      "artist": "Ahub",
+      "url": "https://www.last.fm/music/Ahub/_/%E3%81%82%E3%82%8B%E7%94%B7+-+A+Man",
+      "date": 1796974740000,
+      "nowPlaying": false
+    },
+    {
+      "name": "青と夏 - Ao To Natsu",
+      "artist": "Mrs. GREEN APPLE",
+      "url": "https://www.last.fm/music/Mrs.+GREEN+APPLE/_/%E9%9D%92%E3%81%A8%E5%A4%8F+-+Ao+To+Natsu",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/427730fa301a558e05f0b21ac7b0d692.jpg",
+      "date": 1796974440000,
+      "nowPlaying": false
+    },
+    {
+      "name": "热爱105°C的你",
+      "artist": "阿肆",
+      "url": "https://www.last.fm/music/%E9%98%BF%E8%82%86/_/%E7%83%AD%E7%88%B1105%C2%B0C%E7%9A%84%E4%BD%A0",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/e7d73256fe8eecb94dd506fb43846a47.jpg",
+      "date": 1796974260000,
+      "nowPlaying": false
+    },
+    {
+      "name": "Take Me Home, Country Roads",
+      "artist": "John Denver",
+      "url": "https://www.last.fm/music/John+Denver/_/Take+Me+Home,+Country+Roads",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/c816eab1c72ee7a868d3338d5a61b9b2.jpg",
+      "date": 1796974080000,
+      "nowPlaying": false
+    },
+    {
+      "name": "晩餐歌 - Bansanka",
+      "artist": "tuki.",
+      "url": "https://www.last.fm/music/tuki./_/%E6%99%A9%E9%A4%90%E6%AD%8C+-+Bansanka",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/77cec66ec298e199da7e22b8586adc23.jpg",
+      "date": 1796973840000,
+      "nowPlaying": false
+    },
+    {
+      "name": "螺旋 - RASEN - Acoustic Ver. - - RASEN Acoustic Ver",
+      "artist": "9Lana",
+      "url": "https://www.last.fm/music/9Lana/_/%E8%9E%BA%E6%97%8B+-+RASEN+-+Acoustic+Ver.+-+-+RASEN+Acoustic+Ver",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/0ba9b2c5f1489c9e1833abb13171d72e.jpg",
+      "date": 1796973600000,
+      "nowPlaying": false
+    },
+    {
+      "name": "八方來財(Stacks from All Sides)",
+      "artist": "攬佬SKAI ISYOURGOD",
+      "url": "https://www.last.fm/music/%E6%94%AC%E4%BD%ACSKAI+ISYOURGOD/_/%E5%85%AB%E6%96%B9%E4%BE%86%E8%B2%A1(Stacks+from+All+Sides)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/37df85e24b4efaffa3c08d3f3007b219.png",
+      "date": 1796973420000,
+      "nowPlaying": false
+    },
+    {
+      "name": "You & 合図 - You & aIzu",
+      "artist": "Otonose Kanade",
+      "url": "https://www.last.fm/music/Otonose+Kanade/_/You+&+%E5%90%88%E5%9B%B3+-+You+&+aIzu",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/2de11aa725adcd0c2ccef8535e70da05.jpg",
+      "date": 1796973300000,
+      "nowPlaying": false
+    },
+    {
+      "name": "フィナーレ。 - Finale.",
+      "artist": "eill",
+      "url": "https://www.last.fm/music/eill/_/%E3%83%95%E3%82%A3%E3%83%8A%E3%83%BC%E3%83%AC%E3%80%82+-+Finale.",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/f629a464d2d0c38b41f51ec6a292c0e0.jpg",
+      "date": 1796973000000,
+      "nowPlaying": false
+    },
+    {
+      "name": "Chu♡Chu♡Chu (feat. TaSk)",
+      "artist": "Ganeme",
+      "url": "https://www.last.fm/music/Ganeme/_/Chu%E2%99%A1Chu%E2%99%A1Chu+(feat.+TaSk)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3cb62405de422475deb603ee2ac03090.png",
+      "date": 1796972820000,
       "nowPlaying": false
     }
   ],
   "topArtists": [
     {
       "name": "*LUNA",
-      "playcount": 59,
+      "playcount": 62,
       "url": "https://www.last.fm/music/*LUNA"
     },
     {
@@ -206,18 +212,23 @@
     },
     {
       "name": "9Lana",
-      "playcount": 11,
+      "playcount": 12,
       "url": "https://www.last.fm/music/9Lana"
     },
     {
       "name": "Yorushika",
-      "playcount": 10,
+      "playcount": 12,
       "url": "https://www.last.fm/music/Yorushika"
     },
     {
       "name": "攬佬SKAI ISYOURGOD",
-      "playcount": 10,
+      "playcount": 12,
       "url": "https://www.last.fm/music/%E6%94%AC%E4%BD%ACSKAI+ISYOURGOD"
+    },
+    {
+      "name": "YOASOBI",
+      "playcount": 9,
+      "url": "https://www.last.fm/music/YOASOBI"
     },
     {
       "name": "Ariana Grande",
@@ -225,9 +236,9 @@
       "url": "https://www.last.fm/music/Ariana+Grande"
     },
     {
-      "name": "YOASOBI",
+      "name": "Mrs. GREEN APPLE",
       "playcount": 8,
-      "url": "https://www.last.fm/music/YOASOBI"
+      "url": "https://www.last.fm/music/Mrs.+GREEN+APPLE"
     },
     {
       "name": "*Luna feat. Nenne",
@@ -238,11 +249,6 @@
       "name": "MARUMOCHI from HoneyWorks",
       "playcount": 7,
       "url": "https://www.last.fm/music/MARUMOCHI+from+HoneyWorks"
-    },
-    {
-      "name": "Mrs. GREEN APPLE",
-      "playcount": 7,
-      "url": "https://www.last.fm/music/Mrs.+GREEN+APPLE"
     }
   ],
   "topTracks": [
@@ -250,7 +256,7 @@
       "name": "螺旋 - RASEN - Acoustic Ver. - - RASEN Acoustic Ver",
       "artist": "9Lana",
       "url": "https://www.last.fm/music/9Lana/_/%E8%9E%BA%E6%97%8B+-+RASEN+-+Acoustic+Ver.+-+-+RASEN+Acoustic+Ver",
-      "playcount": 10
+      "playcount": 11
     },
     {
       "name": "Aria (feat. Nenne)",
@@ -259,16 +265,16 @@
       "playcount": 7
     },
     {
+      "name": "Find Me (feat. Hina)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/Find+Me+(feat.+Hina)",
+      "playcount": 7
+    },
+    {
       "name": "supernatural",
       "artist": "Ariana Grande",
       "url": "https://www.last.fm/music/Ariana+Grande/_/supernatural",
       "playcount": 7
-    },
-    {
-      "name": "Find Me (feat. Hina)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/Find+Me+(feat.+Hina)",
-      "playcount": 6
     },
     {
       "name": "ネコカブリーナ - Neko Kaburi-Na",
@@ -283,30 +289,30 @@
       "playcount": 6
     },
     {
+      "name": "PPPP (feat. Hatsune Miku & Kasane Teto)",
+      "artist": "Tak",
+      "url": "https://www.last.fm/music/Tak/_/PPPP+(feat.+Hatsune+Miku+&+Kasane+Teto)",
+      "playcount": 6
+    },
+    {
       "name": "NO BATIDÃO",
       "artist": "ZXKAI",
       "url": "https://www.last.fm/music/ZXKAI/_/NO+BATID%C3%83O",
       "playcount": 6
     },
     {
-      "name": "ほめてよ、ほまれ - Praise me, Homare (feat. Homare Udagawa(CV:Miyu Tomita))",
-      "artist": "MARUMOCHI from HoneyWorks",
-      "url": "https://www.last.fm/music/MARUMOCHI+from+HoneyWorks/_/%E3%81%BB%E3%82%81%E3%81%A6%E3%82%88%E3%80%81%E3%81%BB%E3%81%BE%E3%82%8C+-+Praise+me,+Homare+(feat.+Homare+Udagawa(CV:Miyu+Tomita))",
+      "name": "夏が僕らを呼ぶのなら(2026 Ver.) - If Summer calling us(2026 Ver.) (feat. Yuaru & Nenne)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/%E5%A4%8F%E3%81%8C%E5%83%95%E3%82%89%E3%82%92%E5%91%BC%E3%81%B6%E3%81%AE%E3%81%AA%E3%82%89(2026+Ver.)+-+If+Summer+calling+us(2026+Ver.)+(feat.+Yuaru+&+Nenne)",
       "playcount": 5
     },
     {
-      "name": "花になって - Be a flower",
-      "artist": "Ryokuoushoku Shakai",
-      "url": "https://www.last.fm/music/Ryokuoushoku+Shakai/_/%E8%8A%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6+-+Be+a+flower",
-      "playcount": 5
-    },
-    {
-      "name": "Riders on the Storm (Fredwreck remix) (feat. The Doors)",
-      "artist": "Snoop Dogg",
-      "url": "https://www.last.fm/music/Snoop+Dogg/_/Riders+on+the+Storm+(Fredwreck+remix)+(feat.+The+Doors)",
+      "name": "ある男 - A Man",
+      "artist": "Ahub",
+      "url": "https://www.last.fm/music/Ahub/_/%E3%81%82%E3%82%8B%E7%94%B7+-+A+Man",
       "playcount": 5
     }
   ],
-  "fetchedAt": "2026-12-10T08:00:13.203Z",
+  "fetchedAt": "2026-12-11T09:32:21.374Z",
   "source": "rss"
 }
