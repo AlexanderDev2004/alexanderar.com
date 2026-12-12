@@ -207,18 +207,8 @@
     },
     {
       "name": "kessoku band",
-      "playcount": 17,
+      "playcount": 16,
       "url": "https://www.last.fm/music/kessoku+band"
-    },
-    {
-      "name": "9Lana",
-      "playcount": 12,
-      "url": "https://www.last.fm/music/9Lana"
-    },
-    {
-      "name": "Yorushika",
-      "playcount": 12,
-      "url": "https://www.last.fm/music/Yorushika"
     },
     {
       "name": "攬佬SKAI ISYOURGOD",
@@ -226,19 +216,14 @@
       "url": "https://www.last.fm/music/%E6%94%AC%E4%BD%ACSKAI+ISYOURGOD"
     },
     {
-      "name": "YOASOBI",
+      "name": "9Lana",
+      "playcount": 11,
+      "url": "https://www.last.fm/music/9Lana"
+    },
+    {
+      "name": "Yorushika",
       "playcount": 9,
-      "url": "https://www.last.fm/music/YOASOBI"
-    },
-    {
-      "name": "Ariana Grande",
-      "playcount": 8,
-      "url": "https://www.last.fm/music/Ariana+Grande"
-    },
-    {
-      "name": "Mrs. GREEN APPLE",
-      "playcount": 8,
-      "url": "https://www.last.fm/music/Mrs.+GREEN+APPLE"
+      "url": "https://www.last.fm/music/Yorushika"
     },
     {
       "name": "*Luna feat. Nenne",
@@ -246,9 +231,24 @@
       "url": "https://www.last.fm/music/*Luna+feat.+Nenne"
     },
     {
-      "name": "MARUMOCHI from HoneyWorks",
+      "name": "Mrs. GREEN APPLE",
       "playcount": 7,
-      "url": "https://www.last.fm/music/MARUMOCHI+from+HoneyWorks"
+      "url": "https://www.last.fm/music/Mrs.+GREEN+APPLE"
+    },
+    {
+      "name": "YOASOBI",
+      "playcount": 7,
+      "url": "https://www.last.fm/music/YOASOBI"
+    },
+    {
+      "name": "Northern Baptist Association",
+      "playcount": 6,
+      "url": "https://www.last.fm/music/Northern+Baptist+Association"
+    },
+    {
+      "name": "Tak",
+      "playcount": 6,
+      "url": "https://www.last.fm/music/Tak"
     }
   ],
   "topTracks": [
@@ -271,33 +271,9 @@
       "playcount": 7
     },
     {
-      "name": "supernatural",
-      "artist": "Ariana Grande",
-      "url": "https://www.last.fm/music/Ariana+Grande/_/supernatural",
-      "playcount": 7
-    },
-    {
-      "name": "ネコカブリーナ - Neko Kaburi-Na",
-      "artist": "Nekomata Okayu",
-      "url": "https://www.last.fm/music/Nekomata+Okayu/_/%E3%83%8D%E3%82%B3%E3%82%AB%E3%83%96%E3%83%AA%E3%83%BC%E3%83%8A+-+Neko+Kaburi-Na",
-      "playcount": 6
-    },
-    {
       "name": "To God be the glory",
       "artist": "Northern Baptist Association",
       "url": "https://www.last.fm/music/Northern+Baptist+Association/_/To+God+be+the+glory",
-      "playcount": 6
-    },
-    {
-      "name": "PPPP (feat. Hatsune Miku & Kasane Teto)",
-      "artist": "Tak",
-      "url": "https://www.last.fm/music/Tak/_/PPPP+(feat.+Hatsune+Miku+&+Kasane+Teto)",
-      "playcount": 6
-    },
-    {
-      "name": "NO BATIDÃO",
-      "artist": "ZXKAI",
-      "url": "https://www.last.fm/music/ZXKAI/_/NO+BATID%C3%83O",
       "playcount": 6
     },
     {
@@ -311,8 +287,32 @@
       "artist": "Ahub",
       "url": "https://www.last.fm/music/Ahub/_/%E3%81%82%E3%82%8B%E7%94%B7+-+A+Man",
       "playcount": 5
+    },
+    {
+      "name": "supernatural",
+      "artist": "Ariana Grande",
+      "url": "https://www.last.fm/music/Ariana+Grande/_/supernatural",
+      "playcount": 5
+    },
+    {
+      "name": "青と夏 - Ao To Natsu",
+      "artist": "Mrs. GREEN APPLE",
+      "url": "https://www.last.fm/music/Mrs.+GREEN+APPLE/_/%E9%9D%92%E3%81%A8%E5%A4%8F+-+Ao+To+Natsu",
+      "playcount": 5
+    },
+    {
+      "name": "ネコカブリーナ - Neko Kaburi-Na",
+      "artist": "Nekomata Okayu",
+      "url": "https://www.last.fm/music/Nekomata+Okayu/_/%E3%83%8D%E3%82%B3%E3%82%AB%E3%83%96%E3%83%AA%E3%83%BC%E3%83%8A+-+Neko+Kaburi-Na",
+      "playcount": 5
+    },
+    {
+      "name": "花になって - Be a flower",
+      "artist": "Ryokuoushoku Shakai",
+      "url": "https://www.last.fm/music/Ryokuoushoku+Shakai/_/%E8%8A%B1%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6+-+Be+a+flower",
+      "playcount": 5
     }
   ],
-  "fetchedAt": "2026-12-11T09:32:21.374Z",
+  "fetchedAt": "2026-12-12T09:59:26.533Z",
   "source": "rss"
 }
