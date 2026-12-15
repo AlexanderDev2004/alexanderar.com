@@ -2,6 +2,62 @@
   "username": "Alexander_110",
   "recent": [
     {
+      "name": "To God be the glory",
+      "artist": "Northern Baptist Association",
+      "url": "https://www.last.fm/music/Northern+Baptist+Association/_/To+God+be+the+glory",
+      "date": 1797310020000,
+      "nowPlaying": false
+    },
+    {
+      "name": "思念是一種病",
+      "artist": "張震嶽+Featuring：蔡健雅",
+      "url": "https://www.last.fm/music/%E5%BC%B5%E9%9C%87%E5%B6%BD%252BFeaturing%EF%BC%9A%E8%94%A1%E5%81%A5%E9%9B%85/_/%E6%80%9D%E5%BF%B5%E6%98%AF%E4%B8%80%E7%A8%AE%E7%97%85",
+      "date": 1797238260000,
+      "nowPlaying": false
+    },
+    {
+      "name": "Brain Rot (feat. Kasane Teto)",
+      "artist": "Tokyo Manaka",
+      "url": "https://www.last.fm/music/Tokyo+Manaka/_/Brain+Rot+(feat.+Kasane+Teto)",
+      "date": 1797238080000,
+      "nowPlaying": false
+    },
+    {
+      "name": "まなざしは光 / キタニタツヤ -  Your Gaze, Crepuscular / Tatsuya Kitani",
+      "artist": "Tatsuya Kitani",
+      "url": "https://www.last.fm/music/Tatsuya+Kitani/_/%E3%81%BE%E3%81%AA%E3%81%96%E3%81%97%E3%81%AF%E5%85%89+%2F+%E3%82%AD%E3%82%BF%E3%83%8B%E3%82%BF%E3%83%84%E3%83%A4+-++Your+Gaze,+Crepuscular+%2F+Tatsuya+Kitani",
+      "date": 1797237840000,
+      "nowPlaying": false
+    },
+    {
+      "name": "さよーならまたいつか！",
+      "artist": "Kenshi Yonezu",
+      "url": "https://www.last.fm/music/Kenshi+Yonezu/_/%E3%81%95%E3%82%88%E3%83%BC%E3%81%AA%E3%82%89%E3%81%BE%E3%81%9F%E3%81%84%E3%81%A4%E3%81%8B%EF%BC%81",
+      "date": 1797237660000,
+      "nowPlaying": false
+    },
+    {
+      "name": "病名恋ワズライ - Byoumei Koiwazurai",
+      "artist": "TAKANE NO NADESHIKO",
+      "url": "https://www.last.fm/music/TAKANE+NO+NADESHIKO/_/%E7%97%85%E5%90%8D%E6%81%8B%E3%83%AF%E3%82%BA%E3%83%A9%E3%82%A4+-+Byoumei+Koiwazurai",
+      "date": 1797237420000,
+      "nowPlaying": false
+    },
+    {
+      "name": "HELP!!",
+      "artist": "Kobo Kanaeru",
+      "url": "https://www.last.fm/music/Kobo+Kanaeru/_/HELP!!",
+      "date": 1797237180000,
+      "nowPlaying": false
+    },
+    {
+      "name": "虹 - Niji",
+      "artist": "Masaki Suda",
+      "url": "https://www.last.fm/music/Masaki+Suda/_/%E8%99%B9+-+Niji",
+      "date": 1797236940000,
+      "nowPlaying": false
+    },
+    {
       "name": "「残酷な天使のテーゼ」MUSIC VIDEO（HDver.）/Zankoku na Tenshi no Te-ze“The Cruel Angel's Thesis”",
       "artist": "Yoko Takahashi",
       "url": "https://www.last.fm/music/Yoko+Takahashi/_/%E3%80%8C%E6%AE%8B%E9%85%B7%E3%81%AA%E5%A4%A9%E4%BD%BF%E3%81%AE%E3%83%86%E3%83%BC%E3%82%BC%E3%80%8DMUSIC+VIDEO%EF%BC%88HDver.%EF%BC%89%2FZankoku+na+Tenshi+no+Te-ze%E2%80%9CThe+Cruel+Angel%27s+Thesis%E2%80%9D",
@@ -129,72 +185,12 @@
       "url": "https://www.last.fm/music/*LUNA/_/%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB+-+Time+Capsule+(feat.+Yuaru+&+Nenne)",
       "date": 1797225600000,
       "nowPlaying": false
-    },
-    {
-      "name": "Sense (feat. Nenne)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/Sense+(feat.+Nenne)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/be5166ecd74a16e9d140fdd4d5243f4c.jpg",
-      "date": 1797225300000,
-      "nowPlaying": false
-    },
-    {
-      "name": "あの夏のいつかは(2023 Ver.) - Someday in that Summer(2023 Ver.)",
-      "artist": "*Luna feat. Nenne",
-      "url": "https://www.last.fm/music/*Luna+feat.+Nenne/_/%E3%81%82%E3%81%AE%E5%A4%8F%E3%81%AE%E3%81%84%E3%81%A4%E3%81%8B%E3%81%AF(2023+Ver.)+-+Someday+in+that+Summer(2023+Ver.)",
-      "date": 1797225000000,
-      "nowPlaying": false
-    },
-    {
-      "name": "冒険の書 - Adventure Log",
-      "artist": "*Luna feat. Yuaru",
-      "url": "https://www.last.fm/music/*Luna+feat.+Yuaru/_/%E5%86%92%E9%99%BA%E3%81%AE%E6%9B%B8+-+Adventure+Log",
-      "date": 1797224820000,
-      "nowPlaying": false
-    },
-    {
-      "name": "Aria (feat. Nenne)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/Aria+(feat.+Nenne)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/2f4885d4bc25bca4b2c96044bc14058d.jpg",
-      "date": 1797224520000,
-      "nowPlaying": false
-    },
-    {
-      "name": "夏が僕らを呼ぶのなら - If Summer is calling us (feat. Wakabayashi)",
-      "artist": "*Luna feat. Wakabayashi",
-      "url": "https://www.last.fm/music/*Luna+feat.+Wakabayashi/_/%E5%A4%8F%E3%81%8C%E5%83%95%E3%82%89%E3%82%92%E5%91%BC%E3%81%B6%E3%81%AE%E3%81%AA%E3%82%89+-+If+Summer+is+calling+us+(feat.+Wakabayashi)",
-      "date": 1797224280000,
-      "nowPlaying": false
-    },
-    {
-      "name": "イグニッション - Ignition (feat. Yuaru & Nenne)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%82%B0%E3%83%8B%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3+-+Ignition+(feat.+Yuaru+&+Nenne)",
-      "date": 1797224040000,
-      "nowPlaying": false
-    },
-    {
-      "name": "Unveil (feat. Nenne)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/Unveil+(feat.+Nenne)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/e32d87f768bbb07bcaea7b2eb31e8d88.jpg",
-      "date": 1797223800000,
-      "nowPlaying": false
-    },
-    {
-      "name": "ラストラス - Lustrous (feat. Hatsune Miku)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/%E3%83%A9%E3%82%B9%E3%83%88%E3%83%A9%E3%82%B9+-+Lustrous+(feat.+Hatsune+Miku)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/ecdaf6d7b661729fcdf5843546b549d4.jpg",
-      "date": 1797223440000,
-      "nowPlaying": false
     }
   ],
   "topArtists": [
     {
       "name": "*LUNA",
-      "playcount": 49,
+      "playcount": 48,
       "url": "https://www.last.fm/music/*LUNA"
     },
     {
@@ -208,13 +204,8 @@
       "url": "https://www.last.fm/music/9Lana"
     },
     {
-      "name": "Yorushika",
-      "playcount": 10,
-      "url": "https://www.last.fm/music/Yorushika"
-    },
-    {
       "name": "*Luna feat. Nenne",
-      "playcount": 9,
+      "playcount": 8,
       "url": "https://www.last.fm/music/*Luna+feat.+Nenne"
     },
     {
@@ -223,9 +214,14 @@
       "url": "https://www.last.fm/music/YOASOBI"
     },
     {
-      "name": "Mrs. GREEN APPLE",
+      "name": "Yorushika",
+      "playcount": 8,
+      "url": "https://www.last.fm/music/Yorushika"
+    },
+    {
+      "name": "Northern Baptist Association",
       "playcount": 7,
-      "url": "https://www.last.fm/music/Mrs.+GREEN+APPLE"
+      "url": "https://www.last.fm/music/Northern+Baptist+Association"
     },
     {
       "name": "Tak",
@@ -233,14 +229,14 @@
       "url": "https://www.last.fm/music/Tak"
     },
     {
-      "name": "Northern Baptist Association",
-      "playcount": 6,
-      "url": "https://www.last.fm/music/Northern+Baptist+Association"
+      "name": "*Luna feat. Yuaru",
+      "playcount": 5,
+      "url": "https://www.last.fm/music/*Luna+feat.+Yuaru"
     },
     {
-      "name": "ヨルシカ",
-      "playcount": 6,
-      "url": "https://www.last.fm/music/%E3%83%A8%E3%83%AB%E3%82%B7%E3%82%AB"
+      "name": "♫Original Songs",
+      "playcount": 5,
+      "url": "https://www.last.fm/music/%E2%99%ABOriginal+Songs"
     }
   ],
   "topTracks": [
@@ -266,18 +262,12 @@
       "name": "To God be the glory",
       "artist": "Northern Baptist Association",
       "url": "https://www.last.fm/music/Northern+Baptist+Association/_/To+God+be+the+glory",
-      "playcount": 6
+      "playcount": 7
     },
     {
       "name": "PPPP (feat. Hatsune Miku & Kasane Teto)",
       "artist": "Tak",
       "url": "https://www.last.fm/music/Tak/_/PPPP+(feat.+Hatsune+Miku+&+Kasane+Teto)",
-      "playcount": 6
-    },
-    {
-      "name": "热爱105°C的你",
-      "artist": "阿肆",
-      "url": "https://www.last.fm/music/%E9%98%BF%E8%82%86/_/%E7%83%AD%E7%88%B1105%C2%B0C%E7%9A%84%E4%BD%A0",
       "playcount": 6
     },
     {
@@ -293,18 +283,24 @@
       "playcount": 5
     },
     {
-      "name": "supernatural",
-      "artist": "Ariana Grande",
-      "url": "https://www.last.fm/music/Ariana+Grande/_/supernatural",
+      "name": "You & 合図 - You & aIzu",
+      "artist": "Otonose Kanade",
+      "url": "https://www.last.fm/music/Otonose+Kanade/_/You+&+%E5%90%88%E5%9B%B3+-+You+&+aIzu",
       "playcount": 5
     },
     {
-      "name": "青と夏 - Ao To Natsu",
-      "artist": "Mrs. GREEN APPLE",
-      "url": "https://www.last.fm/music/Mrs.+GREEN+APPLE/_/%E9%9D%92%E3%81%A8%E5%A4%8F+-+Ao+To+Natsu",
+      "name": "热爱105°C的你",
+      "artist": "阿肆",
+      "url": "https://www.last.fm/music/%E9%98%BF%E8%82%86/_/%E7%83%AD%E7%88%B1105%C2%B0C%E7%9A%84%E4%BD%A0",
       "playcount": 5
+    },
+    {
+      "name": "イリオス - Ilios (feat. Nenne)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%83%AA%E3%82%AA%E3%82%B9+-+Ilios+(feat.+Nenne)",
+      "playcount": 4
     }
   ],
-  "fetchedAt": "2026-12-14T08:25:12.156Z",
+  "fetchedAt": "2026-12-15T14:31:28.341Z",
   "source": "rss"
 }
