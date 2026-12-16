@@ -190,33 +190,23 @@
   "topArtists": [
     {
       "name": "*LUNA",
-      "playcount": 48,
+      "playcount": 41,
       "url": "https://www.last.fm/music/*LUNA"
     },
     {
       "name": "kessoku band",
-      "playcount": 16,
+      "playcount": 14,
       "url": "https://www.last.fm/music/kessoku+band"
     },
     {
       "name": "9Lana",
-      "playcount": 11,
+      "playcount": 8,
       "url": "https://www.last.fm/music/9Lana"
     },
     {
       "name": "*Luna feat. Nenne",
-      "playcount": 8,
+      "playcount": 7,
       "url": "https://www.last.fm/music/*Luna+feat.+Nenne"
-    },
-    {
-      "name": "YOASOBI",
-      "playcount": 8,
-      "url": "https://www.last.fm/music/YOASOBI"
-    },
-    {
-      "name": "Yorushika",
-      "playcount": 8,
-      "url": "https://www.last.fm/music/Yorushika"
     },
     {
       "name": "Northern Baptist Association",
@@ -224,19 +214,29 @@
       "url": "https://www.last.fm/music/Northern+Baptist+Association"
     },
     {
-      "name": "Tak",
+      "name": "Yorushika",
       "playcount": 7,
-      "url": "https://www.last.fm/music/Tak"
+      "url": "https://www.last.fm/music/Yorushika"
     },
     {
-      "name": "*Luna feat. Yuaru",
-      "playcount": 5,
-      "url": "https://www.last.fm/music/*Luna+feat.+Yuaru"
+      "name": "Tak",
+      "playcount": 6,
+      "url": "https://www.last.fm/music/Tak"
     },
     {
       "name": "♫Original Songs",
       "playcount": 5,
       "url": "https://www.last.fm/music/%E2%99%ABOriginal+Songs"
+    },
+    {
+      "name": "Otonose Kanade",
+      "playcount": 5,
+      "url": "https://www.last.fm/music/Otonose+Kanade"
+    },
+    {
+      "name": "YOASOBI",
+      "playcount": 5,
+      "url": "https://www.last.fm/music/YOASOBI"
     }
   ],
   "topTracks": [
@@ -244,18 +244,12 @@
       "name": "螺旋 - RASEN - Acoustic Ver. - - RASEN Acoustic Ver",
       "artist": "9Lana",
       "url": "https://www.last.fm/music/9Lana/_/%E8%9E%BA%E6%97%8B+-+RASEN+-+Acoustic+Ver.+-+-+RASEN+Acoustic+Ver",
-      "playcount": 11
+      "playcount": 8
     },
     {
       "name": "Find Me (feat. Hina)",
       "artist": "*LUNA",
       "url": "https://www.last.fm/music/*LUNA/_/Find+Me+(feat.+Hina)",
-      "playcount": 8
-    },
-    {
-      "name": "Aria (feat. Nenne)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/Aria+(feat.+Nenne)",
       "playcount": 7
     },
     {
@@ -265,27 +259,15 @@
       "playcount": 7
     },
     {
-      "name": "PPPP (feat. Hatsune Miku & Kasane Teto)",
-      "artist": "Tak",
-      "url": "https://www.last.fm/music/Tak/_/PPPP+(feat.+Hatsune+Miku+&+Kasane+Teto)",
-      "playcount": 6
-    },
-    {
-      "name": "タイムカプセル - Time Capsule (feat. Yuaru & Nenne)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB+-+Time+Capsule+(feat.+Yuaru+&+Nenne)",
-      "playcount": 5
-    },
-    {
-      "name": "ある男 - A Man",
-      "artist": "Ahub",
-      "url": "https://www.last.fm/music/Ahub/_/%E3%81%82%E3%82%8B%E7%94%B7+-+A+Man",
-      "playcount": 5
-    },
-    {
       "name": "You & 合図 - You & aIzu",
       "artist": "Otonose Kanade",
       "url": "https://www.last.fm/music/Otonose+Kanade/_/You+&+%E5%90%88%E5%9B%B3+-+You+&+aIzu",
+      "playcount": 5
+    },
+    {
+      "name": "PPPP (feat. Hatsune Miku & Kasane Teto)",
+      "artist": "Tak",
+      "url": "https://www.last.fm/music/Tak/_/PPPP+(feat.+Hatsune+Miku+&+Kasane+Teto)",
       "playcount": 5
     },
     {
@@ -295,12 +277,30 @@
       "playcount": 5
     },
     {
+      "name": "Aria (feat. Nenne)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/Aria+(feat.+Nenne)",
+      "playcount": 4
+    },
+    {
       "name": "イリオス - Ilios (feat. Nenne)",
       "artist": "*LUNA",
       "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%83%AA%E3%82%AA%E3%82%B9+-+Ilios+(feat.+Nenne)",
       "playcount": 4
+    },
+    {
+      "name": "ある男 - A Man",
+      "artist": "Ahub",
+      "url": "https://www.last.fm/music/Ahub/_/%E3%81%82%E3%82%8B%E7%94%B7+-+A+Man",
+      "playcount": 4
+    },
+    {
+      "name": "DEMON'S SHOT",
+      "artist": "Aiobahn +81",
+      "url": "https://www.last.fm/music/Aiobahn+%252B81/_/DEMON%27S+SHOT",
+      "playcount": 4
     }
   ],
-  "fetchedAt": "2026-12-15T14:31:28.341Z",
+  "fetchedAt": "2026-12-16T08:52:27.677Z",
   "source": "rss"
 }
