@@ -101,60 +101,10 @@
         ],
         "mergedCount": 3,
         "lastMergedAt": "2026-05-07T15:49:12Z"
-      },
-      {
-        "repository": {
-          "name": "backend_jawara",
-          "full_name": "pblkelompok1/backend_jawara",
-          "url": "https://github.com/pblkelompok1/backend_jawara",
-          "stargazerCount": 0
-        },
-        "prs": [
-          {
-            "id": 3744032909,
-            "number": 4,
-            "title": "fix: correct formatting in README for finance reports and rate limiti…",
-            "state": "merged",
-            "merged_at": "2025-12-18T17:24:33Z",
-            "created_at": "2025-12-18T17:23:05Z",
-            "updated_at": "2025-12-18T17:24:33Z",
-            "url": "https://github.com/pblkelompok1/backend_jawara/pull/4",
-            "repository": {
-              "name": "backend_jawara",
-              "full_name": "pblkelompok1/backend_jawara",
-              "url": "https://github.com/pblkelompok1/backend_jawara",
-              "stargazerCount": 0
-            },
-            "additions": 2,
-            "deletions": 2,
-            "changedFiles": 1
-          },
-          {
-            "id": 3744019617,
-            "number": 3,
-            "title": "Dev/alex",
-            "state": "merged",
-            "merged_at": "2025-12-18T17:19:45Z",
-            "created_at": "2025-12-18T17:19:22Z",
-            "updated_at": "2025-12-18T17:19:45Z",
-            "url": "https://github.com/pblkelompok1/backend_jawara/pull/3",
-            "repository": {
-              "name": "backend_jawara",
-              "full_name": "pblkelompok1/backend_jawara",
-              "url": "https://github.com/pblkelompok1/backend_jawara",
-              "stargazerCount": 0
-            },
-            "additions": 201,
-            "deletions": 0,
-            "changedFiles": 1
-          }
-        ],
-        "mergedCount": 2,
-        "lastMergedAt": "2025-12-18T17:24:33Z"
       }
     ],
-    "totalPRs": 6,
-    "fetchedAt": "2026-12-18T21:15:04.542Z"
+    "totalPRs": 4,
+    "fetchedAt": "2026-12-19T20:24:07.461Z"
   },
   "activity": {
     "totalContributions": 1077,
@@ -2218,12 +2168,17 @@
             "date": "2026-12-18",
             "contributionCount": 4,
             "intensity": 1
+          },
+          {
+            "date": "2026-12-19",
+            "contributionCount": 0,
+            "intensity": 0
           }
         ]
       }
     ],
     "longestStreak": 23,
-    "fetchedAt": "2026-12-18T21:14:57.451Z"
+    "fetchedAt": "2026-12-19T20:24:01.997Z"
   },
-  "generatedAt": "2026-12-18T21:15:04.542Z"
+  "generatedAt": "2026-12-19T20:24:07.461Z"
 }
