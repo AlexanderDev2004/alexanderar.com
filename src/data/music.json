@@ -194,7 +194,7 @@
   "topArtists": [
     {
       "name": "*LUNA",
-      "playcount": 48,
+      "playcount": 45,
       "url": "https://www.last.fm/music/*LUNA"
     },
     {
@@ -203,29 +203,14 @@
       "url": "https://www.last.fm/music/Yorushika"
     },
     {
-      "name": "kessoku band",
-      "playcount": 16,
-      "url": "https://www.last.fm/music/kessoku+band"
-    },
-    {
       "name": "9Lana",
-      "playcount": 9,
+      "playcount": 8,
       "url": "https://www.last.fm/music/9Lana"
     },
     {
       "name": "YOASOBI",
-      "playcount": 9,
-      "url": "https://www.last.fm/music/YOASOBI"
-    },
-    {
-      "name": "Tak",
       "playcount": 8,
-      "url": "https://www.last.fm/music/Tak"
-    },
-    {
-      "name": "*Luna feat. Nenne",
-      "playcount": 7,
-      "url": "https://www.last.fm/music/*Luna+feat.+Nenne"
+      "url": "https://www.last.fm/music/YOASOBI"
     },
     {
       "name": "Kenshi Yonezu",
@@ -238,8 +223,23 @@
       "url": "https://www.last.fm/music/Northern+Baptist+Association"
     },
     {
-      "name": "RADWIMPS",
+      "name": "Tak",
       "playcount": 7,
+      "url": "https://www.last.fm/music/Tak"
+    },
+    {
+      "name": "*Luna feat. Nenne",
+      "playcount": 6,
+      "url": "https://www.last.fm/music/*Luna+feat.+Nenne"
+    },
+    {
+      "name": "Otonose Kanade",
+      "playcount": 6,
+      "url": "https://www.last.fm/music/Otonose+Kanade"
+    },
+    {
+      "name": "RADWIMPS",
+      "playcount": 6,
       "url": "https://www.last.fm/music/RADWIMPS"
     }
   ],
@@ -254,7 +254,7 @@
       "name": "螺旋 - RASEN - Acoustic Ver. - - RASEN Acoustic Ver",
       "artist": "9Lana",
       "url": "https://www.last.fm/music/9Lana/_/%E8%9E%BA%E6%97%8B+-+RASEN+-+Acoustic+Ver.+-+-+RASEN+Acoustic+Ver",
-      "playcount": 9
+      "playcount": 8
     },
     {
       "name": "To God be the glory",
@@ -269,21 +269,15 @@
       "playcount": 6
     },
     {
-      "name": "PPPP (feat. Hatsune Miku & Kasane Teto)",
-      "artist": "Tak",
-      "url": "https://www.last.fm/music/Tak/_/PPPP+(feat.+Hatsune+Miku+&+Kasane+Teto)",
-      "playcount": 6
-    },
-    {
-      "name": "Aria (feat. Nenne)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/Aria+(feat.+Nenne)",
-      "playcount": 5
-    },
-    {
       "name": "DEMON'S SHOT",
       "artist": "Aiobahn +81",
       "url": "https://www.last.fm/music/Aiobahn+%252B81/_/DEMON%27S+SHOT",
+      "playcount": 5
+    },
+    {
+      "name": "PPPP (feat. Hatsune Miku & Kasane Teto)",
+      "artist": "Tak",
+      "url": "https://www.last.fm/music/Tak/_/PPPP+(feat.+Hatsune+Miku+&+Kasane+Teto)",
       "playcount": 5
     },
     {
@@ -293,9 +287,9 @@
       "playcount": 5
     },
     {
-      "name": "イグニッション - Ignition (feat. Yuaru & Nenne)",
+      "name": "Aria (feat. Nenne)",
       "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%82%B0%E3%83%8B%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3+-+Ignition+(feat.+Yuaru+&+Nenne)",
+      "url": "https://www.last.fm/music/*LUNA/_/Aria+(feat.+Nenne)",
       "playcount": 4
     },
     {
@@ -303,8 +297,14 @@
       "artist": "*LUNA",
       "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%83%AA%E3%82%AA%E3%82%B9+-+Ilios+(feat.+Nenne)",
       "playcount": 4
+    },
+    {
+      "name": "ある男 - A Man",
+      "artist": "Ahub",
+      "url": "https://www.last.fm/music/Ahub/_/%E3%81%82%E3%82%8B%E7%94%B7+-+A+Man",
+      "playcount": 4
     }
   ],
-  "fetchedAt": "2026-12-18T22:34:49.006Z",
+  "fetchedAt": "2026-12-19T21:49:10.836Z",
   "source": "rss"
 }
