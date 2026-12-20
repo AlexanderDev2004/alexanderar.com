@@ -194,18 +194,13 @@
   "topArtists": [
     {
       "name": "*LUNA",
-      "playcount": 45,
+      "playcount": 35,
       "url": "https://www.last.fm/music/*LUNA"
     },
     {
       "name": "Yorushika",
-      "playcount": 17,
+      "playcount": 15,
       "url": "https://www.last.fm/music/Yorushika"
-    },
-    {
-      "name": "9Lana",
-      "playcount": 8,
-      "url": "https://www.last.fm/music/9Lana"
     },
     {
       "name": "YOASOBI",
@@ -218,28 +213,33 @@
       "url": "https://www.last.fm/music/+noredirect/Kenshi+Yonezu"
     },
     {
-      "name": "Northern Baptist Association",
-      "playcount": 7,
-      "url": "https://www.last.fm/music/Northern+Baptist+Association"
-    },
-    {
       "name": "Tak",
       "playcount": 7,
       "url": "https://www.last.fm/music/Tak"
     },
     {
-      "name": "*Luna feat. Nenne",
+      "name": "9Lana",
       "playcount": 6,
+      "url": "https://www.last.fm/music/9Lana"
+    },
+    {
+      "name": "*Luna feat. Nenne",
+      "playcount": 5,
       "url": "https://www.last.fm/music/*Luna+feat.+Nenne"
     },
     {
+      "name": "♫Original Songs",
+      "playcount": 5,
+      "url": "https://www.last.fm/music/%E2%99%ABOriginal+Songs"
+    },
+    {
       "name": "Otonose Kanade",
-      "playcount": 6,
+      "playcount": 5,
       "url": "https://www.last.fm/music/Otonose+Kanade"
     },
     {
       "name": "RADWIMPS",
-      "playcount": 6,
+      "playcount": 5,
       "url": "https://www.last.fm/music/RADWIMPS"
     }
   ],
@@ -248,30 +248,18 @@
       "name": "Find Me (feat. Hina)",
       "artist": "*LUNA",
       "url": "https://www.last.fm/music/*LUNA/_/Find+Me+(feat.+Hina)",
-      "playcount": 9
+      "playcount": 7
     },
     {
       "name": "螺旋 - RASEN - Acoustic Ver. - - RASEN Acoustic Ver",
       "artist": "9Lana",
       "url": "https://www.last.fm/music/9Lana/_/%E8%9E%BA%E6%97%8B+-+RASEN+-+Acoustic+Ver.+-+-+RASEN+Acoustic+Ver",
-      "playcount": 8
-    },
-    {
-      "name": "To God be the glory",
-      "artist": "Northern Baptist Association",
-      "url": "https://www.last.fm/music/Northern+Baptist+Association/_/To+God+be+the+glory",
-      "playcount": 7
+      "playcount": 6
     },
     {
       "name": "You & 合図 - You & aIzu",
       "artist": "Otonose Kanade",
       "url": "https://www.last.fm/music/Otonose+Kanade/_/You+&+%E5%90%88%E5%9B%B3+-+You+&+aIzu",
-      "playcount": 6
-    },
-    {
-      "name": "DEMON'S SHOT",
-      "artist": "Aiobahn +81",
-      "url": "https://www.last.fm/music/Aiobahn+%252B81/_/DEMON%27S+SHOT",
       "playcount": 5
     },
     {
@@ -281,30 +269,42 @@
       "playcount": 5
     },
     {
-      "name": "热爱105°C的你",
-      "artist": "阿肆",
-      "url": "https://www.last.fm/music/%E9%98%BF%E8%82%86/_/%E7%83%AD%E7%88%B1105%C2%B0C%E7%9A%84%E4%BD%A0",
-      "playcount": 5
-    },
-    {
       "name": "Aria (feat. Nenne)",
       "artist": "*LUNA",
       "url": "https://www.last.fm/music/*LUNA/_/Aria+(feat.+Nenne)",
       "playcount": 4
     },
     {
-      "name": "イリオス - Ilios (feat. Nenne)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%83%AA%E3%82%AA%E3%82%B9+-+Ilios+(feat.+Nenne)",
+      "name": "DEMON'S SHOT",
+      "artist": "Aiobahn +81",
+      "url": "https://www.last.fm/music/Aiobahn+%252B81/_/DEMON%27S+SHOT",
       "playcount": 4
     },
     {
-      "name": "ある男 - A Man",
-      "artist": "Ahub",
-      "url": "https://www.last.fm/music/Ahub/_/%E3%81%82%E3%82%8B%E7%94%B7+-+A+Man",
+      "name": "To God be the glory",
+      "artist": "Northern Baptist Association",
+      "url": "https://www.last.fm/music/Northern+Baptist+Association/_/To+God+be+the+glory",
       "playcount": 4
+    },
+    {
+      "name": "热爱105°C的你",
+      "artist": "阿肆",
+      "url": "https://www.last.fm/music/%E9%98%BF%E8%82%86/_/%E7%83%AD%E7%88%B1105%C2%B0C%E7%9A%84%E4%BD%A0",
+      "playcount": 4
+    },
+    {
+      "name": "イグニッション - Ignition (feat. Yuaru & Nenne)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%82%B0%E3%83%8B%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3+-+Ignition+(feat.+Yuaru+&+Nenne)",
+      "playcount": 3
+    },
+    {
+      "name": "イリオス - Ilios (feat. Nenne)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%83%AA%E3%82%AA%E3%82%B9+-+Ilios+(feat.+Nenne)",
+      "playcount": 3
     }
   ],
-  "fetchedAt": "2026-12-19T21:49:10.836Z",
+  "fetchedAt": "2026-12-20T22:03:07.367Z",
   "source": "rss"
 }
