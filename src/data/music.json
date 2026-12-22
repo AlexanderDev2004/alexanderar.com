@@ -2,215 +2,234 @@
   "username": "Alexander_110",
   "recent": [
     {
-      "name": "不得不愛",
-      "artist": "潘瑋柏",
-      "url": "https://www.last.fm/music/%E6%BD%98%E7%91%8B%E6%9F%8F/_/%E4%B8%8D%E5%BE%97%E4%B8%8D%E6%84%9B",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/13d6f8351f94baba34714ac87049bffc.jpg",
-      "date": 1797578700000,
-      "nowPlaying": false
-    },
-    {
-      "name": "恶作剧 (Live)",
-      "artist": "姚晓棠",
-      "url": "https://www.last.fm/music/%E5%A7%9A%E6%99%93%E6%A3%A0/_/%E6%81%B6%E4%BD%9C%E5%89%A7+(Live)",
-      "date": 1797578460000,
-      "nowPlaying": false
-    },
-    {
-      "name": "万有引力",
-      "artist": "F*yy",
-      "url": "https://www.last.fm/music/F*yy/_/%E4%B8%87%E6%9C%89%E5%BC%95%E5%8A%9B",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/755abccb291fd59bed38d11bd686f941.jpg",
-      "date": 1797578220000,
-      "nowPlaying": false
-    },
-    {
-      "name": "把喜欢吹进风",
-      "artist": "雪球",
-      "url": "https://www.last.fm/music/%E9%9B%AA%E7%90%83/_/%E6%8A%8A%E5%96%9C%E6%AC%A2%E5%90%B9%E8%BF%9B%E9%A3%8E",
-      "date": 1797578040000,
-      "nowPlaying": false
-    },
-    {
-      "name": "来一碗老于 - 再见吧 那个让我疯狂的女孩「对不起，没能成为你想要的男孩。」",
-      "artist": "KarenDaidai Music Channel",
-      "url": "https://www.last.fm/music/KarenDaidai+Music+Channel/_/%E6%9D%A5%E4%B8%80%E7%A2%97%E8%80%81%E4%BA%8E+-+%E5%86%8D%E8%A7%81%E5%90%A7+%E9%82%A3%E4%B8%AA%E8%AE%A9%E6%88%91%E7%96%AF%E7%8B%82%E7%9A%84%E5%A5%B3%E5%AD%A9%E3%80%8C%E5%AF%B9%E4%B8%8D%E8%B5%B7%EF%BC%8C%E6%B2%A1%E8%83%BD%E6%88%90%E4%B8%BA%E4%BD%A0%E6%83%B3%E8%A6%81%E7%9A%84%E7%94%B7%E5%AD%A9%E3%80%82%E3%80%8D",
-      "date": 1797577740000,
-      "nowPlaying": false
-    },
-    {
-      "name": "大头针 - 如果你也听说 (心碎版)「 如果你也听说，有没有想过我。」",
-      "artist": "KarenDaidai Music Channel",
-      "url": "https://www.last.fm/music/KarenDaidai+Music+Channel/_/%E5%A4%A7%E5%A4%B4%E9%92%88+-+%E5%A6%82%E6%9E%9C%E4%BD%A0%E4%B9%9F%E5%90%AC%E8%AF%B4+(%E5%BF%83%E7%A2%8E%E7%89%88)%E3%80%8C+%E5%A6%82%E6%9E%9C%E4%BD%A0%E4%B9%9F%E5%90%AC%E8%AF%B4%EF%BC%8C%E6%9C%89%E6%B2%A1%E6%9C%89%E6%83%B3%E8%BF%87%E6%88%91%E3%80%82%E3%80%8D",
-      "date": 1797577440000,
-      "nowPlaying": false
-    },
-    {
-      "name": "Dear Odette, Come and Build a Snowman With Me - Chinese Version",
-      "artist": "HOYO-MiX",
-      "url": "https://www.last.fm/music/HOYO-MiX/_/Dear+Odette,+Come+and+Build+a+Snowman+With+Me+-+Chinese+Version",
-      "date": 1797577320000,
-      "nowPlaying": false
-    },
-    {
-      "name": "Being a Good Girl Hurts (Chinese Version)",
-      "artist": "Yena",
-      "url": "https://www.last.fm/music/Yena/_/Being+a+Good+Girl+Hurts+(Chinese+Version)",
-      "date": 1797577140000,
-      "nowPlaying": false
-    },
-    {
-      "name": "Chinese & Dickin Pt.1 (feat. Team Clutch)",
-      "artist": "DigBar",
-      "url": "https://www.last.fm/music/DigBar/_/Chinese+&+Dickin+Pt.1+(feat.+Team+Clutch)",
-      "date": 1797577020000,
-      "nowPlaying": false
-    },
-    {
-      "name": "大展鴻圖(Blueprint Supreme)",
-      "artist": "攬佬SKAI ISYOURGOD",
-      "url": "https://www.last.fm/music/%E6%94%AC%E4%BD%ACSKAI+ISYOURGOD/_/%E5%A4%A7%E5%B1%95%E9%B4%BB%E5%9C%96(Blueprint+Supreme)",
-      "date": 1797576840000,
-      "nowPlaying": false
-    },
-    {
-      "name": "(特別演出: 派偉俊)【告白氣球 Love Confession】",
-      "artist": "Jay Chou",
-      "url": "https://www.last.fm/music/Jay+Chou/_/(%E7%89%B9%E5%88%A5%E6%BC%94%E5%87%BA:+%E6%B4%BE%E5%81%89%E4%BF%8A)%E3%80%90%E5%91%8A%E7%99%BD%E6%B0%A3%E7%90%83+Love+Confession%E3%80%91",
-      "date": 1797576540000,
-      "nowPlaying": false
-    },
-    {
-      "name": "月亮代表我的心",
-      "artist": "鄧麗君",
-      "url": "https://www.last.fm/music/%E9%84%A7%E9%BA%97%E5%90%9B/_/%E6%9C%88%E4%BA%AE%E4%BB%A3%E8%A1%A8%E6%88%91%E7%9A%84%E5%BF%83",
-      "date": 1797576360000,
-      "nowPlaying": false
-    },
-    {
-      "name": "好きだから。 - Sukidakara (feat. Ren)",
-      "artist": "YUIKA",
-      "url": "https://www.last.fm/music/YUIKA/_/%E5%A5%BD%E3%81%8D%E3%81%A0%E3%81%8B%E3%82%89%E3%80%82+-+Sukidakara+(feat.+Ren)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/7b971c597291680fe27411ba23ec3a1f.jpg",
-      "date": 1797575940000,
-      "nowPlaying": false
-    },
-    {
-      "name": "Grand Escape (feat. Toko Miura)",
+      "name": "Is There Still Anything That Love Can Do? (Movie Edit)",
       "artist": "RADWIMPS",
-      "url": "https://www.last.fm/music/RADWIMPS/_/Grand+Escape+(feat.+Toko+Miura)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3553170cf87718adbd435ca6b67e3bfe.jpg",
-      "date": 1797570120000,
+      "url": "https://www.last.fm/music/RADWIMPS/_/Is+There+Still+Anything+That+Love+Can+Do%3F+(Movie+Edit)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3748e67123d7fded58bcb3132fbdf46a.jpg",
+      "date": 1797842580000,
       "nowPlaying": false
     },
     {
-      "name": "星降る海 - Starry Sea",
-      "artist": "Aqu3ra",
-      "url": "https://www.last.fm/music/Aqu3ra/_/%E6%98%9F%E9%99%8D%E3%82%8B%E6%B5%B7+-+Starry+Sea",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/80191c25055aed6cf95828bd727e44ee.jpg",
-      "date": 1797569820000,
+      "name": "UNDEAD",
+      "artist": "YOASOBI",
+      "url": "https://www.last.fm/music/YOASOBI/_/UNDEAD",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/25c18a9e9309a36b8a968a9bacef040f.jpg",
+      "date": 1797842400000,
       "nowPlaying": false
     },
     {
-      "name": "HELP!!",
-      "artist": "Kobo Kanaeru",
-      "url": "https://www.last.fm/music/Kobo+Kanaeru/_/HELP!!",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/ec1c2d14b26bbfa8416748e277ee354e.jpg",
-      "date": 1797569640000,
-      "nowPlaying": false
-    },
-    {
-      "name": "You & 合図 - You & aIzu",
-      "artist": "Otonose Kanade",
-      "url": "https://www.last.fm/music/Otonose+Kanade/_/You+&+%E5%90%88%E5%9B%B3+-+You+&+aIzu",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/2de11aa725adcd0c2ccef8535e70da05.jpg",
-      "date": 1797569520000,
-      "nowPlaying": false
-    },
-    {
-      "name": "Chiisana Koi no Uta",
-      "artist": "Takahashi Rie",
-      "url": "https://www.last.fm/music/Takahashi+Rie/_/Chiisana+Koi+no+Uta",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/acd5d8a9cdb7531373eb9e495cbd1d66.jpg",
-      "date": 1797569280000,
-      "nowPlaying": false
-    },
-    {
-      "name": "LIKE YOU o(>< = ><)o LOVE YOU?",
-      "artist": "The Shiunji Family Children",
-      "url": "https://www.last.fm/music/The+Shiunji+Family+Children/_/LIKE+YOU+o(%3E%3C+=+%3E%3C)o+LOVE+YOU%3F",
-      "date": 1797569040000,
-      "nowPlaying": false
-    },
-    {
-      "name": "ヤラララ - YARARARA (feat. Kasane Teto)",
-      "artist": "AnythingBecomeMoe",
-      "url": "https://www.last.fm/music/AnythingBecomeMoe/_/%E3%83%A4%E3%83%A9%E3%83%A9%E3%83%A9+-+YARARARA+(feat.+Kasane+Teto)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/ee77f98195ac7b4f98aec4cf8c50e44b.png",
-      "date": 1797568860000,
-      "nowPlaying": false
-    },
-    {
-      "name": "MONSTER",
-      "artist": "Eir Aoi",
-      "url": "https://www.last.fm/music/Eir+Aoi/_/MONSTER",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/e831e7e2c8476ed1d4bc10b3257f44ff.jpg",
-      "date": 1797568620000,
-      "nowPlaying": false
-    },
-    {
-      "name": "晩餐歌 - Bansanka",
-      "artist": "tuki.",
-      "url": "https://www.last.fm/music/tuki./_/%E6%99%A9%E9%A4%90%E6%AD%8C+-+Bansanka",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/77cec66ec298e199da7e22b8586adc23.jpg",
-      "date": 1797568440000,
-      "nowPlaying": false
-    },
-    {
-      "name": "KICK BACK",
-      "artist": "Kenshi Yonezu",
-      "url": "https://www.last.fm/music/Kenshi+Yonezu/_/KICK+BACK",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/4c4e6c93455689e610c1e0789a91eef0.jpg",
-      "date": 1797568260000,
-      "nowPlaying": false
-    },
-    {
-      "name": "花に亡霊 - Ghost in a Flower",
+      "name": "Madder",
       "artist": "Yorushika",
-      "url": "https://www.last.fm/music/Yorushika/_/%E8%8A%B1%E3%81%AB%E4%BA%A1%E9%9C%8A+-+Ghost+in+a+Flower",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3564ae94b21654526d390ad6e61d8e26.jpg",
-      "date": 1797568020000,
+      "url": "https://www.last.fm/music/Yorushika/_/Madder",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/19668e182b103ea0d3ad44194a94352f.jpg",
+      "date": 1797842160000,
       "nowPlaying": false
     },
     {
-      "name": "Amore",
-      "artist": "ReoNa",
-      "url": "https://www.last.fm/music/ReoNa/_/Amore",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/0f837f1b109454f1fc0924e2785ff83a.jpg",
-      "date": 1797567720000,
+      "name": "Floria",
+      "artist": "HIbana",
+      "url": "https://www.last.fm/music/HIbana/_/Floria",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/ac7a03defd54ec95d39c00927c98a039.jpg",
+      "date": 1797841980000,
+      "nowPlaying": false
+    },
+    {
+      "name": "IRIS OUT",
+      "artist": "Kenshi Yonezu",
+      "url": "https://www.last.fm/music/Kenshi+Yonezu/_/IRIS+OUT",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/f0de0bebe59d8d767a6d92a195b81597.jpg",
+      "date": 1797841800000,
+      "nowPlaying": false
+    },
+    {
+      "name": "spiral",
+      "artist": "Longman",
+      "url": "https://www.last.fm/music/Longman/_/spiral",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5aaabe0c024534007cda2f4a0342ae5d.png",
+      "date": 1797841560000,
+      "nowPlaying": false
+    },
+    {
+      "name": "乙女どもよ。",
+      "artist": "TAKANE NO NADESHIKO",
+      "url": "https://www.last.fm/music/TAKANE+NO+NADESHIKO/_/%E4%B9%99%E5%A5%B3%E3%81%A9%E3%82%82%E3%82%88%E3%80%82",
+      "date": 1797841320000,
+      "nowPlaying": false
+    },
+    {
+      "name": "Kaiju",
+      "artist": "Sakanaction",
+      "url": "https://www.last.fm/music/Sakanaction/_/Kaiju",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/a6a56c6c544662642b10277fb0218743.jpg",
+      "date": 1797841020000,
+      "nowPlaying": false
+    },
+    {
+      "name": "Find Me feat.Hina from miolly",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/Find+Me+feat.Hina+from+miolly",
+      "date": 1797840780000,
+      "nowPlaying": false
+    },
+    {
+      "name": "Plover",
+      "artist": "Yorushika",
+      "url": "https://www.last.fm/music/Yorushika/_/Plover",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/c6b0c678e12cd6a6b69edb1a03319327.jpg",
+      "date": 1797840540000,
+      "nowPlaying": false
+    },
+    {
+      "name": "If Summer is calling us",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/If+Summer+is+calling+us",
+      "date": 1797840240000,
+      "nowPlaying": false
+    },
+    {
+      "name": "Muad’Dib",
+      "artist": "Hans Zimmer",
+      "url": "https://www.last.fm/music/Hans+Zimmer/_/Muad%E2%80%99Dib",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/b2929ae6af0f366258433c31ca656cab.jpg",
+      "date": 1797840060000,
+      "nowPlaying": false
+    },
+    {
+      "name": "Muad’Dib",
+      "artist": "Hans Zimmer",
+      "url": "https://www.last.fm/music/Hans+Zimmer/_/Muad%E2%80%99Dib",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/b2929ae6af0f366258433c31ca656cab.jpg",
+      "date": 1797839940000,
+      "nowPlaying": false
+    },
+    {
+      "name": "騙シ愛 - Damashiai",
+      "artist": "tuki.",
+      "url": "https://www.last.fm/music/tuki./_/%E9%A8%99%E3%82%B7%E6%84%9B+-+Damashiai",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/4725f307e1ecad10d671614ed75100e3.jpg",
+      "date": 1797832620000,
+      "nowPlaying": false
+    },
+    {
+      "name": "又三郎 - Matasaburo",
+      "artist": "Yorushika",
+      "url": "https://www.last.fm/music/Yorushika/_/%E5%8F%88%E4%B8%89%E9%83%8E+-+Matasaburo",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/a3c5e23f3c4c56c32fb707429a319764.jpg",
+      "date": 1797832380000,
+      "nowPlaying": false
+    },
+    {
+      "name": "片想いの初恋 - unrequited first love (feat. nenne)",
+      "artist": "hinatasora",
+      "url": "https://www.last.fm/music/hinatasora/_/%E7%89%87%E6%83%B3%E3%81%84%E3%81%AE%E5%88%9D%E6%81%8B+-+unrequited+first+love+(feat.+nenne)",
+      "date": 1797832140000,
+      "nowPlaying": false
+    },
+    {
+      "name": "あの夏のいつかは(2023 Ver.) - Someday in that Summer(2023 Ver.)",
+      "artist": "*Luna feat. Nenne",
+      "url": "https://www.last.fm/music/*Luna+feat.+Nenne/_/%E3%81%82%E3%81%AE%E5%A4%8F%E3%81%AE%E3%81%84%E3%81%A4%E3%81%8B%E3%81%AF(2023+Ver.)+-+Someday+in+that+Summer(2023+Ver.)",
+      "date": 1797831840000,
+      "nowPlaying": false
+    },
+    {
+      "name": "螺旋 - RASEN - Acoustic Ver. - - RASEN Acoustic Ver",
+      "artist": "9Lana",
+      "url": "https://www.last.fm/music/9Lana/_/%E8%9E%BA%E6%97%8B+-+RASEN+-+Acoustic+Ver.+-+-+RASEN+Acoustic+Ver",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/0ba9b2c5f1489c9e1833abb13171d72e.jpg",
+      "date": 1797831600000,
+      "nowPlaying": false
+    },
+    {
+      "name": "ダブルシャッフル - Double Shuffle",
+      "artist": "Nana Mizuki",
+      "url": "https://www.last.fm/music/Nana+Mizuki/_/%E3%83%80%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A3%E3%83%83%E3%83%95%E3%83%AB+-+Double+Shuffle",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/e332101fd11feebc4d69c81f883b14c9.jpg",
+      "date": 1797831420000,
+      "nowPlaying": false
+    },
+    {
+      "name": "イリオス - Ilios (feat. Nenne)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%83%AA%E3%82%AA%E3%82%B9+-+Ilios+(feat.+Nenne)",
+      "date": 1797831120000,
+      "nowPlaying": false
+    },
+    {
+      "name": "spiral",
+      "artist": "Longman",
+      "url": "https://www.last.fm/music/Longman/_/spiral",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/5aaabe0c024534007cda2f4a0342ae5d.png",
+      "date": 1797830880000,
+      "nowPlaying": false
+    },
+    {
+      "name": "私は、わたしの事が好き。 - Watashiwa Watashino Kotoga Suki",
+      "artist": "HoneyWorks",
+      "url": "https://www.last.fm/music/HoneyWorks/_/%E7%A7%81%E3%81%AF%E3%80%81%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AE%E4%BA%8B%E3%81%8C%E5%A5%BD%E3%81%8D%E3%80%82+-+Watashiwa+Watashino+Kotoga+Suki",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/89fe1b60c8aac277b43cc14bf35b3685.jpg",
+      "date": 1797830640000,
+      "nowPlaying": false
+    },
+    {
+      "name": "HoYoHoYoにしてあげる♪ - I'll HoYo HoYo You (feat. Hatsune Miku)",
+      "artist": "inosoo",
+      "url": "https://www.last.fm/music/inosoo/_/HoYoHoYo%E3%81%AB%E3%81%97%E3%81%A6%E3%81%82%E3%81%92%E3%82%8B%E2%99%AA+-+I%27ll+HoYo+HoYo+You+(feat.+Hatsune+Miku)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/bae656e342c6b04f9270bd5683d9863b.jpg",
+      "date": 1797830460000,
+      "nowPlaying": false
+    },
+    {
+      "name": "タイムカプセル - Time Capsule (feat. Yuaru & Nenne)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB+-+Time+Capsule+(feat.+Yuaru+&+Nenne)",
+      "date": 1797830220000,
+      "nowPlaying": false
+    },
+    {
+      "name": "愛にできることはまだあるかい (Movie edit) - Is There Still Anything That Love Can Do? (Movie Edit)",
+      "artist": "RADWIMPS",
+      "url": "https://www.last.fm/music/RADWIMPS/_/%E6%84%9B%E3%81%AB%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AF%E3%81%BE%E3%81%A0%E3%81%82%E3%82%8B%E3%81%8B%E3%81%84+(Movie+edit)+-+Is+There+Still+Anything+That+Love+Can+Do%3F+(Movie+Edit)",
+      "image": "https://lastfm-img.freetls.fastly.net/i/u/174s/3748e67123d7fded58bcb3132fbdf46a.jpg",
+      "date": 1797830100000,
       "nowPlaying": false
     }
   ],
   "topArtists": [
     {
       "name": "*LUNA",
-      "playcount": 35,
+      "playcount": 43,
       "url": "https://www.last.fm/music/*LUNA"
     },
     {
       "name": "Yorushika",
-      "playcount": 15,
+      "playcount": 19,
       "url": "https://www.last.fm/music/Yorushika"
     },
     {
       "name": "YOASOBI",
-      "playcount": 8,
+      "playcount": 10,
       "url": "https://www.last.fm/music/YOASOBI"
     },
     {
       "name": "Kenshi Yonezu",
-      "playcount": 7,
+      "playcount": 8,
       "url": "https://www.last.fm/music/+noredirect/Kenshi+Yonezu"
+    },
+    {
+      "name": "*Luna feat. Nenne",
+      "playcount": 7,
+      "url": "https://www.last.fm/music/*Luna+feat.+Nenne"
+    },
+    {
+      "name": "9Lana",
+      "playcount": 7,
+      "url": "https://www.last.fm/music/9Lana"
+    },
+    {
+      "name": "RADWIMPS",
+      "playcount": 7,
+      "url": "https://www.last.fm/music/RADWIMPS"
     },
     {
       "name": "Tak",
@@ -218,29 +237,14 @@
       "url": "https://www.last.fm/music/Tak"
     },
     {
-      "name": "9Lana",
+      "name": "Otonose Kanade",
       "playcount": 6,
-      "url": "https://www.last.fm/music/9Lana"
-    },
-    {
-      "name": "*Luna feat. Nenne",
-      "playcount": 5,
-      "url": "https://www.last.fm/music/*Luna+feat.+Nenne"
+      "url": "https://www.last.fm/music/Otonose+Kanade"
     },
     {
       "name": "♫Original Songs",
       "playcount": 5,
       "url": "https://www.last.fm/music/%E2%99%ABOriginal+Songs"
-    },
-    {
-      "name": "Otonose Kanade",
-      "playcount": 5,
-      "url": "https://www.last.fm/music/Otonose+Kanade"
-    },
-    {
-      "name": "RADWIMPS",
-      "playcount": 5,
-      "url": "https://www.last.fm/music/RADWIMPS"
     }
   ],
   "topTracks": [
@@ -248,18 +252,36 @@
       "name": "Find Me (feat. Hina)",
       "artist": "*LUNA",
       "url": "https://www.last.fm/music/*LUNA/_/Find+Me+(feat.+Hina)",
-      "playcount": 7
+      "playcount": 8
     },
     {
       "name": "螺旋 - RASEN - Acoustic Ver. - - RASEN Acoustic Ver",
       "artist": "9Lana",
       "url": "https://www.last.fm/music/9Lana/_/%E8%9E%BA%E6%97%8B+-+RASEN+-+Acoustic+Ver.+-+-+RASEN+Acoustic+Ver",
-      "playcount": 6
+      "playcount": 7
     },
     {
       "name": "You & 合図 - You & aIzu",
       "artist": "Otonose Kanade",
       "url": "https://www.last.fm/music/Otonose+Kanade/_/You+&+%E5%90%88%E5%9B%B3+-+You+&+aIzu",
+      "playcount": 6
+    },
+    {
+      "name": "Aria (feat. Nenne)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/Aria+(feat.+Nenne)",
+      "playcount": 5
+    },
+    {
+      "name": "イリオス - Ilios (feat. Nenne)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%83%AA%E3%82%AA%E3%82%B9+-+Ilios+(feat.+Nenne)",
+      "playcount": 5
+    },
+    {
+      "name": "DEMON'S SHOT",
+      "artist": "Aiobahn +81",
+      "url": "https://www.last.fm/music/Aiobahn+%252B81/_/DEMON%27S+SHOT",
       "playcount": 5
     },
     {
@@ -269,42 +291,24 @@
       "playcount": 5
     },
     {
-      "name": "Aria (feat. Nenne)",
+      "name": "UNDEAD",
+      "artist": "YOASOBI",
+      "url": "https://www.last.fm/music/YOASOBI/_/UNDEAD",
+      "playcount": 5
+    },
+    {
+      "name": "タイムカプセル - Time Capsule (feat. Yuaru & Nenne)",
       "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/Aria+(feat.+Nenne)",
+      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB+-+Time+Capsule+(feat.+Yuaru+&+Nenne)",
       "playcount": 4
     },
     {
-      "name": "DEMON'S SHOT",
-      "artist": "Aiobahn +81",
-      "url": "https://www.last.fm/music/Aiobahn+%252B81/_/DEMON%27S+SHOT",
+      "name": "Chu♡Chu♡Chu (feat. TaSk)",
+      "artist": "Ganeme",
+      "url": "https://www.last.fm/music/Ganeme/_/Chu%E2%99%A1Chu%E2%99%A1Chu+(feat.+TaSk)",
       "playcount": 4
-    },
-    {
-      "name": "To God be the glory",
-      "artist": "Northern Baptist Association",
-      "url": "https://www.last.fm/music/Northern+Baptist+Association/_/To+God+be+the+glory",
-      "playcount": 4
-    },
-    {
-      "name": "热爱105°C的你",
-      "artist": "阿肆",
-      "url": "https://www.last.fm/music/%E9%98%BF%E8%82%86/_/%E7%83%AD%E7%88%B1105%C2%B0C%E7%9A%84%E4%BD%A0",
-      "playcount": 4
-    },
-    {
-      "name": "イグニッション - Ignition (feat. Yuaru & Nenne)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%82%B0%E3%83%8B%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3+-+Ignition+(feat.+Yuaru+&+Nenne)",
-      "playcount": 3
-    },
-    {
-      "name": "イリオス - Ilios (feat. Nenne)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%83%AA%E3%82%AA%E3%82%B9+-+Ilios+(feat.+Nenne)",
-      "playcount": 3
     }
   ],
-  "fetchedAt": "2026-12-20T22:03:07.367Z",
+  "fetchedAt": "2026-12-22T01:09:07.446Z",
   "source": "rss"
 }
