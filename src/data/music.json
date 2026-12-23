@@ -198,12 +198,12 @@
   "topArtists": [
     {
       "name": "*LUNA",
-      "playcount": 43,
+      "playcount": 40,
       "url": "https://www.last.fm/music/*LUNA"
     },
     {
       "name": "Yorushika",
-      "playcount": 19,
+      "playcount": 18,
       "url": "https://www.last.fm/music/Yorushika"
     },
     {
@@ -217,24 +217,19 @@
       "url": "https://www.last.fm/music/+noredirect/Kenshi+Yonezu"
     },
     {
-      "name": "*Luna feat. Nenne",
+      "name": "Tak",
       "playcount": 7,
+      "url": "https://www.last.fm/music/Tak"
+    },
+    {
+      "name": "*Luna feat. Nenne",
+      "playcount": 6,
       "url": "https://www.last.fm/music/*Luna+feat.+Nenne"
     },
     {
       "name": "9Lana",
-      "playcount": 7,
+      "playcount": 6,
       "url": "https://www.last.fm/music/9Lana"
-    },
-    {
-      "name": "RADWIMPS",
-      "playcount": 7,
-      "url": "https://www.last.fm/music/RADWIMPS"
-    },
-    {
-      "name": "Tak",
-      "playcount": 7,
-      "url": "https://www.last.fm/music/Tak"
     },
     {
       "name": "Otonose Kanade",
@@ -242,9 +237,14 @@
       "url": "https://www.last.fm/music/Otonose+Kanade"
     },
     {
-      "name": "♫Original Songs",
+      "name": "RADWIMPS",
+      "playcount": 6,
+      "url": "https://www.last.fm/music/RADWIMPS"
+    },
+    {
+      "name": "Aiobahn +81",
       "playcount": 5,
-      "url": "https://www.last.fm/music/%E2%99%ABOriginal+Songs"
+      "url": "https://www.last.fm/music/Aiobahn+%252B81"
     }
   ],
   "topTracks": [
@@ -258,19 +258,13 @@
       "name": "螺旋 - RASEN - Acoustic Ver. - - RASEN Acoustic Ver",
       "artist": "9Lana",
       "url": "https://www.last.fm/music/9Lana/_/%E8%9E%BA%E6%97%8B+-+RASEN+-+Acoustic+Ver.+-+-+RASEN+Acoustic+Ver",
-      "playcount": 7
+      "playcount": 6
     },
     {
       "name": "You & 合図 - You & aIzu",
       "artist": "Otonose Kanade",
       "url": "https://www.last.fm/music/Otonose+Kanade/_/You+&+%E5%90%88%E5%9B%B3+-+You+&+aIzu",
       "playcount": 6
-    },
-    {
-      "name": "Aria (feat. Nenne)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/Aria+(feat.+Nenne)",
-      "playcount": 5
     },
     {
       "name": "イリオス - Ilios (feat. Nenne)",
@@ -297,9 +291,9 @@
       "playcount": 5
     },
     {
-      "name": "タイムカプセル - Time Capsule (feat. Yuaru & Nenne)",
+      "name": "Aria (feat. Nenne)",
       "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB+-+Time+Capsule+(feat.+Yuaru+&+Nenne)",
+      "url": "https://www.last.fm/music/*LUNA/_/Aria+(feat.+Nenne)",
       "playcount": 4
     },
     {
@@ -307,8 +301,14 @@
       "artist": "Ganeme",
       "url": "https://www.last.fm/music/Ganeme/_/Chu%E2%99%A1Chu%E2%99%A1Chu+(feat.+TaSk)",
       "playcount": 4
+    },
+    {
+      "name": "IRIS OUT",
+      "artist": "Kenshi Yonezu",
+      "url": "https://www.last.fm/music/Kenshi+Yonezu/_/IRIS+OUT",
+      "playcount": 4
     }
   ],
-  "fetchedAt": "2026-12-22T23:38:02.933Z",
+  "fetchedAt": "2026-12-23T23:37:23.368Z",
   "source": "rss"
 }
