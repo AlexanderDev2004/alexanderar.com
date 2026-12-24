@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 880" width="640" height="880" role="img" aria-labelledby="title desc">
+  <title id="title">SOLID principles and 11 game development design patterns</title>
+  <desc id="desc">A field guide map: five SOLID principles on the left; creation and lifecycle, gameplay and behavior, and performance and data patterns from Unity's e-book on the right.</desc>
+  <style>
+    .sans { font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .kicker { font-size: 10px; font-weight: 700; letter-spacing: 2px; fill: #82996F; }
+    .h1 { font-size: 30px; font-weight: 800; fill: #4A4A3F; letter-spacing: -0.5px; }
+    .sub { font-size: 12.5px; fill: #7D8471; }
+    .panel { fill: #FAF7F1; stroke: #D9D1C1; stroke-width: 1.2; }
+    .group-title { font-size: 11px; font-weight: 700; letter-spacing: 1.6px; fill: #82996F; }
+    .item-title { font-size: 14px; font-weight: 700; fill: #4A4A3F; }
+    .item-desc { font-size: 11.5px; fill: #7D8471; }
+    .letter { font-size: 12px; font-weight: 700; fill: #FAF7F1; text-anchor: middle; dominant-baseline: central; }
+    .pill { fill: #F1EBE1; stroke: #D9D1C1; stroke-width: 1.1; }
+    .pill-text { font-size: 13.5px; font-weight: 700; fill: #4A4A3F; text-anchor: middle; dominant-baseline: central; }
+    .foot { font-size: 11px; fill: #7D8471; }
+    .rule { stroke: #D9D1C1; stroke-width: 1.1; }
+  </style>
+
+  <rect width="640" height="880" fill="#F1EBE1"/>
+  <rect x="14" y="14" width="612" height="852" rx="14" fill="none" stroke="#D9D1C1" stroke-width="1.5"/>
+
+  <text x="40" y="52" class="sans kicker">GAME DEV FIELD GUIDE</text>
+  <text x="40" y="88" class="sans h1">SOLID + Design Patterns</text>
+  <text x="40" y="112" class="sans sub">A practical map for game code that scales — and stays maintainable</text>
+
+  <!-- SOLID panel -->
+  <rect x="36" y="132" width="568" height="282" rx="12" class="panel"/>
+  <text x="56" y="162" class="sans group-title">SOLID PRINCIPLES</text>
+
+  <!-- S -->
+  <circle cx="70" cy="192" r="13" fill="#82996F"/>
+  <text x="70" y="192" class="sans letter">S</text>
+  <text x="94" y="191" class="sans item-title">Single Responsibility</text>
+  <text x="94" y="207" class="sans item-desc">One job, one reason to change</text>
+
+  <!-- O -->
+  <circle cx="70" cy="240" r="13" fill="#82996F"/>
+  <text x="70" y="240" class="sans letter">O</text>
+  <text x="94" y="239" class="sans item-title">Open/Closed</text>
+  <text x="94" y="255" class="sans item-desc">Extend without editing</text>
+
+  <!-- L -->
+  <circle cx="70" cy="288" r="13" fill="#82996F"/>
+  <text x="70" y="288" class="sans letter">L</text>
+  <text x="94" y="287" class="sans item-title">Liskov Substitution</text>
+  <text x="94" y="303" class="sans item-desc">Subtypes keep the contract</text>
+
+  <!-- I -->
+  <circle cx="70" cy="336" r="13" fill="#82996F"/>
+  <text x="70" y="336" class="sans letter">I</text>
+  <text x="94" y="335" class="sans item-title">Interface Segregation</text>
+  <text x="94" y="351" class="sans item-desc">Small, focused interfaces</text>
+
+  <!-- D -->
+  <circle cx="70" cy="384" r="13" fill="#82996F"/>
+  <text x="70" y="384" class="sans letter">D</text>
+  <text x="94" y="383" class="sans item-title">Dependency Inversion</text>
+  <text x="94" y="399" class="sans item-desc">Depend on abstractions</text>
+
+  <!-- Creation & lifecycle -->
+  <rect x="36" y="430" width="568" height="96" rx="12" class="panel"/>
+  <text x="56" y="460" class="sans group-title">CREATION &amp; LIFECYCLE</text>
+  <rect x="56" y="474" width="168" height="34" rx="17" class="pill"/>
+  <text x="140" y="491" class="sans pill-text">Factory</text>
+  <rect x="238" y="474" width="168" height="34" rx="17" class="pill"/>
+  <text x="322" y="491" class="sans pill-text">Object Pool</text>
+  <rect x="420" y="474" width="168" height="34" rx="17" class="pill"/>
+  <text x="504" y="491" class="sans pill-text">Singleton</text>
+
+  <!-- Gameplay & behavior -->
+  <rect x="36" y="540" width="568" height="132" rx="12" class="panel"/>
+  <text x="56" y="570" class="sans group-title">GAMEPLAY &amp; BEHAVIOR</text>
+  <rect x="56" y="584" width="168" height="34" rx="17" class="pill"/>
+  <text x="140" y="601" class="sans pill-text">Command</text>
+  <rect x="238" y="584" width="168" height="34" rx="17" class="pill"/>
+  <text x="322" y="601" class="sans pill-text">State</text>
+  <rect x="420" y="584" width="168" height="34" rx="17" class="pill"/>
+  <text x="504" y="601" class="sans pill-text">Observer</text>
+  <rect x="56" y="626" width="168" height="34" rx="17" class="pill"/>
+  <text x="140" y="643" class="sans pill-text">Strategy</text>
+  <rect x="238" y="626" width="168" height="34" rx="17" class="pill"/>
+  <text x="322" y="643" class="sans pill-text">MVP</text>
+  <rect x="420" y="626" width="168" height="34" rx="17" class="pill"/>
+  <text x="504" y="643" class="sans pill-text">MVVM</text>
+
+  <!-- Performance & data -->
+  <rect x="36" y="686" width="568" height="96" rx="12" class="panel"/>
+  <text x="56" y="716" class="sans group-title">PERFORMANCE &amp; DATA</text>
+  <rect x="56" y="730" width="168" height="34" rx="17" class="pill"/>
+  <text x="140" y="747" class="sans pill-text">Flyweight</text>
+  <rect x="238" y="730" width="168" height="34" rx="17" class="pill"/>
+  <text x="322" y="747" class="sans pill-text">Dirty Flag</text>
+  <text x="504" y="739" class="sans foot" text-anchor="middle">Already in Unity:</text>
+  <text x="504" y="755" class="sans foot" text-anchor="middle" font-weight="700" fill="#4A4A3F">ObjectPool · UnityEvents</text>
+  <text x="504" y="770" class="sans foot" text-anchor="middle" font-weight="700" fill="#4A4A3F">Animator</text>
+
+  <line x1="36" y1="806" x2="604" y2="806" class="rule"/>
+  <text x="36" y="830" class="sans foot" font-weight="700" fill="#4A4A3F">KISS first — patterns are tools, not rules.</text>
+  <text x="36" y="848" class="sans foot">Sources: Unity e-book (2024) · Game Programming Patterns · Refactoring.Guru · Martin (2000)</text>
+</svg>

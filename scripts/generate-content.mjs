@@ -27,6 +27,7 @@ import { createHighlighter, escapeHtml } from '@tanstack/highlight';
 import { diff } from '@tanstack/highlight/languages/diff';
 import { php } from '@tanstack/highlight/languages/php';
 import { shell } from '@tanstack/highlight/languages/shell';
+import { csharp } from '@tanstack/highlight/languages/csharp';
 
 const root = process.cwd();
 const outPath = join(root, 'src', 'data', 'content.json');
@@ -117,13 +118,17 @@ function rewriteMedia(source) {
  */
 const highlighter = createHighlighter({
   fallbackLanguage: 'plaintext',
-  languages: [shell, php, diff],
+  languages: [shell, php, diff, csharp],
 });
 
 const CODE_BLOCK_RE = /<pre><code(?: class="language-([\w-]+)")?>([\s\S]*?)<\/code><\/pre>/g;
 
 function decodeEntities(text) {
   return text
+    .replaceAll('&#x3C;', '<')
+    .replaceAll('&#x3E;', '>')
+    .replace(/&#(\d+);/g, (_m, code) => String.fromCodePoint(Number(code)))
+    .replace(/&#x([0-9a-f]+);/gi, (_m, code) => String.fromCodePoint(Number.parseInt(code, 16)))
     .replaceAll('&lt;', '<')
     .replaceAll('&gt;', '>')
     .replaceAll('&quot;', '"')
