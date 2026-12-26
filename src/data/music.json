@@ -198,7 +198,7 @@
   "topArtists": [
     {
       "name": "*LUNA",
-      "playcount": 40,
+      "playcount": 39,
       "url": "https://www.last.fm/music/*LUNA"
     },
     {
@@ -217,19 +217,9 @@
       "url": "https://www.last.fm/music/+noredirect/Kenshi+Yonezu"
     },
     {
-      "name": "Tak",
-      "playcount": 7,
-      "url": "https://www.last.fm/music/Tak"
-    },
-    {
       "name": "*Luna feat. Nenne",
       "playcount": 6,
       "url": "https://www.last.fm/music/*Luna+feat.+Nenne"
-    },
-    {
-      "name": "9Lana",
-      "playcount": 6,
-      "url": "https://www.last.fm/music/9Lana"
     },
     {
       "name": "Otonose Kanade",
@@ -240,6 +230,16 @@
       "name": "RADWIMPS",
       "playcount": 6,
       "url": "https://www.last.fm/music/RADWIMPS"
+    },
+    {
+      "name": "Tak",
+      "playcount": 6,
+      "url": "https://www.last.fm/music/Tak"
+    },
+    {
+      "name": "9Lana",
+      "playcount": 5,
+      "url": "https://www.last.fm/music/9Lana"
     },
     {
       "name": "Aiobahn +81",
@@ -255,33 +255,21 @@
       "playcount": 8
     },
     {
-      "name": "螺旋 - RASEN - Acoustic Ver. - - RASEN Acoustic Ver",
-      "artist": "9Lana",
-      "url": "https://www.last.fm/music/9Lana/_/%E8%9E%BA%E6%97%8B+-+RASEN+-+Acoustic+Ver.+-+-+RASEN+Acoustic+Ver",
-      "playcount": 6
-    },
-    {
       "name": "You & 合図 - You & aIzu",
       "artist": "Otonose Kanade",
       "url": "https://www.last.fm/music/Otonose+Kanade/_/You+&+%E5%90%88%E5%9B%B3+-+You+&+aIzu",
       "playcount": 6
     },
     {
-      "name": "イリオス - Ilios (feat. Nenne)",
-      "artist": "*LUNA",
-      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%83%AA%E3%82%AA%E3%82%B9+-+Ilios+(feat.+Nenne)",
+      "name": "螺旋 - RASEN - Acoustic Ver. - - RASEN Acoustic Ver",
+      "artist": "9Lana",
+      "url": "https://www.last.fm/music/9Lana/_/%E8%9E%BA%E6%97%8B+-+RASEN+-+Acoustic+Ver.+-+-+RASEN+Acoustic+Ver",
       "playcount": 5
     },
     {
       "name": "DEMON'S SHOT",
       "artist": "Aiobahn +81",
       "url": "https://www.last.fm/music/Aiobahn+%252B81/_/DEMON%27S+SHOT",
-      "playcount": 5
-    },
-    {
-      "name": "PPPP (feat. Hatsune Miku & Kasane Teto)",
-      "artist": "Tak",
-      "url": "https://www.last.fm/music/Tak/_/PPPP+(feat.+Hatsune+Miku+&+Kasane+Teto)",
       "playcount": 5
     },
     {
@@ -297,9 +285,9 @@
       "playcount": 4
     },
     {
-      "name": "Chu♡Chu♡Chu (feat. TaSk)",
-      "artist": "Ganeme",
-      "url": "https://www.last.fm/music/Ganeme/_/Chu%E2%99%A1Chu%E2%99%A1Chu+(feat.+TaSk)",
+      "name": "イリオス - Ilios (feat. Nenne)",
+      "artist": "*LUNA",
+      "url": "https://www.last.fm/music/*LUNA/_/%E3%82%A4%E3%83%AA%E3%82%AA%E3%82%B9+-+Ilios+(feat.+Nenne)",
       "playcount": 4
     },
     {
@@ -307,8 +295,20 @@
       "artist": "Kenshi Yonezu",
       "url": "https://www.last.fm/music/Kenshi+Yonezu/_/IRIS+OUT",
       "playcount": 4
+    },
+    {
+      "name": "PPPP (feat. Hatsune Miku & Kasane Teto)",
+      "artist": "Tak",
+      "url": "https://www.last.fm/music/Tak/_/PPPP+(feat.+Hatsune+Miku+&+Kasane+Teto)",
+      "playcount": 4
+    },
+    {
+      "name": "晩餐歌 - Bansanka",
+      "artist": "tuki.",
+      "url": "https://www.last.fm/music/tuki./_/%E6%99%A9%E9%A4%90%E6%AD%8C+-+Bansanka",
+      "playcount": 4
     }
   ],
-  "fetchedAt": "2026-12-25T23:16:02.271Z",
+  "fetchedAt": "2026-12-26T22:34:11.626Z",
   "source": "rss"
 }
