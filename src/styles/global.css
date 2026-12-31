@@ -1376,6 +1376,217 @@ details[open] .chev {
   flex-wrap: wrap;
   align-items: center;
 }
+/* blog detail: widen the article so the "on this page" aside fits beside it */
+.article.blog-doc {
+  max-width: 1100px;
+  padding: 64px 48px 0;
+}
+.article.blog-doc h1 {
+  max-width: 24ch;
+}
+.blog-doc-grid {
+  margin-top: 34px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+.blog-doc-grid.has-toc {
+  grid-template-columns: minmax(0, 1fr) 272px;
+  gap: 48px;
+}
+.blog-body .md-body {
+  margin-top: 0;
+}
+.blog-aside {
+  /* Stretch to the body's row so the sticky card inside has room to travel. */
+  align-self: stretch;
+}
+
+/* "on this page" card — numbered sections, nested dots, active-section pill */
+.blog-toc-card {
+  position: sticky;
+  top: 78px;
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 98px);
+  border: 1px solid rgba(88, 104, 76, 0.24);
+  border-radius: 16px;
+  background:
+    radial-gradient(130% 70% at 100% 0%, rgba(156, 175, 136, 0.26), transparent 62%),
+    linear-gradient(180deg, #f6f2e7 0%, #efe9db 100%);
+  box-shadow:
+    0 16px 36px rgba(74, 74, 63, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  overflow: hidden;
+}
+.blog-toc-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--sage-deep), var(--sage) 58%, transparent);
+}
+.blog-toc-head {
+  display: flex;
+  align-items: center;
+  padding: 15px 16px 12px;
+  border-bottom: 1px solid rgba(88, 104, 76, 0.14);
+  background: rgba(255, 255, 255, 0.24);
+}
+.blog-toc-head-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+.blog-toc-kicker {
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.35;
+  text-transform: uppercase;
+  color: var(--sage-deep);
+}
+.blog-toc-count {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  line-height: 1.35;
+  color: var(--stone);
+}
+.blog-toc-scroll {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(88, 104, 76, 0.28) transparent;
+  padding: 8px 8px 10px;
+}
+.blog-toc-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.blog-toc-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.blog-toc-scroll::-webkit-scrollbar-thumb {
+  background: rgba(88, 104, 76, 0.26);
+  border-radius: 999px;
+}
+.blog-toc-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--sage-deep);
+}
+.blog-toc {
+  display: grid;
+  gap: 2px;
+}
+.blog-toc-link {
+  display: block;
+  padding: 6px 10px;
+  border-radius: 9px;
+  color: var(--olive);
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: break-word;
+  transition:
+    background 0.16s ease,
+    color 0.16s ease,
+    box-shadow 0.16s ease;
+}
+.blog-toc-link:hover {
+  background: rgba(156, 175, 136, 0.16);
+  color: var(--sage-deep);
+}
+.blog-toc-link.is-sub {
+  padding: 4px 10px 4px 22px;
+  color: var(--body-muted);
+  font-size: 11.5px;
+  font-weight: 400;
+}
+.blog-toc-link.is-active {
+  background: linear-gradient(90deg, rgba(156, 175, 136, 0.32), rgba(156, 175, 136, 0.08));
+  box-shadow: inset 2px 0 0 var(--sage-deep);
+  color: var(--green-ink);
+  font-weight: 700;
+}
+
+/* collapsible "on this page" shown above the post on narrow screens */
+.blog-toc-mobile {
+  position: relative;
+  display: none;
+  margin-bottom: 26px;
+  border: 1px solid rgba(88, 104, 76, 0.24);
+  border-radius: 16px;
+  background:
+    radial-gradient(130% 80% at 100% 0%, rgba(156, 175, 136, 0.22), transparent 62%),
+    linear-gradient(180deg, #f6f2e7 0%, #efe9db 100%);
+  box-shadow:
+    0 12px 26px rgba(74, 74, 63, 0.09),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  overflow: hidden;
+}
+.blog-toc-mobile::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--sage-deep), var(--sage) 58%, transparent);
+}
+.blog-toc-mobile summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  cursor: pointer;
+  list-style: none;
+}
+.blog-toc-mobile summary::-webkit-details-marker {
+  display: none;
+}
+.blog-toc-mobile summary .blog-toc-head-text {
+  flex: 1;
+}
+.blog-toc-chevron {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(88, 104, 76, 0.2);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  color: var(--sage-deep);
+  font-size: 17px;
+  transition: transform 0.22s ease, background 0.16s ease;
+}
+.blog-toc-mobile[open] .blog-toc-chevron {
+  transform: rotate(180deg);
+  background: rgba(156, 175, 136, 0.3);
+}
+.blog-toc-mobile-list {
+  max-height: min(58vh, 460px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  border-top: 1px solid rgba(88, 104, 76, 0.14);
+  padding: 8px 8px 10px;
+}
+@media (max-width: 960px) {
+  .blog-doc-grid.has-toc {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .blog-aside {
+    display: none;
+  }
+  .blog-toc-mobile {
+    display: block;
+  }
+}
+@media (max-width: 640px) {
+  .article.blog-doc {
+    padding: 48px 20px 0;
+  }
+}
 .article .report-actions {
   margin-top: 18px;
   display: flex;
@@ -1446,6 +1657,12 @@ details[open] .chev {
 .md-body h2 { font-size: 22px; }
 .md-body h3 { font-size: 18px; }
 .md-body h4 { font-size: 16px; }
+/* heading anchors must clear the sticky nav when jumped to */
+.md-body h2,
+.md-body h3,
+.md-body h4 {
+  scroll-margin-top: 80px;
+}
 .md-body p {
   margin: 12px 0;
   color: var(--body-muted);

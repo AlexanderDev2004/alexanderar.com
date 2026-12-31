@@ -64,9 +64,10 @@ function normalizeHeadingLevels() {
 }
 
 /**
- * Gives every heading in the body an id so links can target it, and records the
- * top-level sections for the report page's "on this page" list. Runs after
- * normalizeHeadingLevels, so the top level is always h2.
+ * Gives every heading in the body an id so links can target it, and records
+ * the headings for the "on this page" lists (reports keep the top-level h2
+ * sections, blogs keep h2 and h3). Runs after normalizeHeadingLevels, so the
+ * top level is always h2.
  */
 function collectHeadings(tree, sink) {
   const seen = new Map()
@@ -82,7 +83,7 @@ function collectHeadings(tree, sink) {
       seen.set(base, count + 1)
       const id = count === 0 ? base : `${base}-${count + 1}`
       node.properties = { ...node.properties, id }
-      if (text && node.tagName === 'h2') sink.push({ id, text })
+      if (text) sink.push({ id, text, depth: Number(node.tagName[1]) })
     }
     for (const child of node.children ?? []) visit(child)
   }
@@ -254,13 +255,21 @@ const blogs = [];
 for (const file of readDir(join(root, 'src', 'content', 'blogs'))) {
   const raw = readFileSync(join(root, 'src', 'content', 'blogs', file), 'utf8');
   const { data, content } = matter(raw);
+  // Heading ids are written into the HTML so the post page's "on this page"
+  // list can link to them, and collected here for the same list.
+  const headings = [];
+  const html = await renderMarkdown(
+    content,
+    markdownProcessor(() => (tree) => collectHeadings(tree, headings)),
+  );
   blogs.push({
     slug: slugOf(file),
     title: asString(data.title, 'Untitled'),
     date: isoDate(data.date),
     description: asString(data.description),
     tags: asStringArray(data.tags),
-    html: await renderMarkdown(content),
+    headings: headings.filter((h) => h.depth <= 3),
+    html,
   });
 }
 blogs.sort((a, b) => b.date.localeCompare(a.date));
@@ -332,7 +341,7 @@ for (const file of readDir(join(root, 'src', 'content', 'reports'))) {
     tags: asStringArray(data.tags),
     pdf: asString(data.pdf) || undefined,
     summary: asString(data.summary) || firstParagraph(html),
-    headings,
+    headings: headings.filter((h) => h.depth === 2).map(({ id, text }) => ({ id, text })),
     recommendedActions,
     fix: fixCode.trim()
       ? { lang: asString(data.fix?.lang, 'text'), html: highlightCode(fixCode, asString(data.fix?.lang)) }

@@ -8,12 +8,21 @@
 import raw from '../data/content.json';
 import { normalizeSlug } from './slug';
 
+export interface BlogHeading {
+  id: string;
+  text: string;
+  /** Rendered heading level: 2 for a section, 3 for a subsection. */
+  depth: number;
+}
+
 export interface BlogPost {
   slug: string;
   title: string;
   date: string; // ISO date
   description: string;
   tags: string[];
+  /** Body headings, for the post page's "on this page" list. */
+  headings: BlogHeading[];
   html: string;
 }
 
