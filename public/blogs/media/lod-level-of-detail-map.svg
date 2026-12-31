@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 950" width="640" height="950" role="img" aria-labelledby="title desc">
+  <title id="title">Level of Detail (LOD) field guide</title>
+  <desc id="desc">A visual map of LOD: spend triangles where they change pixels, the two jobs of generating and selecting LODs, four failure modes, the LOD toolbox, simplification with edge collapse and quadric error metrics, and a runtime screen-space error test from a 2025 GPU-driven Vulkan thesis.</desc>
+  <style>
+    .sans { font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; }
+    .kicker { font-size: 10px; font-weight: 700; letter-spacing: 2px; fill: #82996F; }
+    .h1 { font-size: 30px; font-weight: 800; fill: #4A4A3F; letter-spacing: -0.5px; }
+    .sub { font-size: 12.5px; fill: #7D8471; }
+    .panel { fill: #FAF7F1; stroke: #D9D1C1; stroke-width: 1.2; }
+    .card { fill: #F1EBE1; stroke: #D9D1C1; stroke-width: 1.1; }
+    .group-title { font-size: 10.5px; font-weight: 700; letter-spacing: 1.5px; fill: #82996F; }
+    .body { font-size: 11.5px; fill: #5F6557; }
+    .small { font-size: 10.5px; fill: #6E7562; }
+    .tiny { font-size: 9.5px; fill: #7D8471; }
+    .center { text-anchor: middle; }
+    .item-title { font-size: 13px; font-weight: 700; fill: #4A4A3F; }
+    .item-desc { font-size: 10.5px; fill: #6E7562; }
+    .badge { fill: #82996F; }
+    .badge-num { font-size: 10px; font-weight: 700; fill: #FAF7F1; text-anchor: middle; dominant-baseline: central; }
+    .rule { stroke: #D9D1C1; stroke-width: 1.1; }
+    .mesh { fill: #F1EBE1; stroke: #7D8471; stroke-width: 1.2; stroke-linejoin: round; }
+    .spoke { fill: none; stroke: #98A28D; stroke-width: 0.9; stroke-linecap: round; }
+    .mesh-hi { fill: none; stroke: #82996F; stroke-width: 2; stroke-linecap: round; }
+    .dot { fill: #B08163; }
+    .formula-label { font-size: 9.5px; font-weight: 700; letter-spacing: 1.5px; fill: #D9D1C1; }
+    .formula { font-family: 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; font-size: 15px; font-weight: 700; fill: #FAF7F1; }
+    .formula-note { font-size: 10.5px; fill: #E3DDD0; }
+    .foot-bold { font-size: 11px; font-weight: 700; fill: #4A4A3F; }
+    .foot { font-size: 9.8px; fill: #6E7562; }
+  </style>
+
+  <rect width="640" height="950" fill="#F1EBE1"/>
+  <rect x="14" y="14" width="612" height="922" rx="14" fill="none" stroke="#D9D1C1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="40" y="52" class="sans kicker">COMPUTER GRAPHICS FIELD GUIDE</text>
+  <text x="40" y="88" class="sans h1">Level of Detail (LOD)</text>
+  <text x="40" y="112" class="sans sub">Render the triangles that change pixels. Skip the ones that do not.</text>
+
+  <!-- The core idea -->
+  <rect x="36" y="132" width="568" height="140" rx="12" class="panel"/>
+  <text x="56" y="160" class="sans group-title">THE CORE IDEA</text>
+  <text x="56" y="187" class="sans body">Triangles cost work even when they cover</text>
+  <text x="56" y="206" class="sans body">less than a pixel. LOD spends detail where</text>
+  <text x="56" y="225" class="sans body">it changes the image — usually by</text>
+  <text x="56" y="244" class="sans body">shrinking the triangle budget with distance.</text>
+
+  <text x="486" y="160" class="sans tiny center" letter-spacing="0.5">SAME OBJECT, SMALLER ON SCREEN</text>
+
+  <!-- dense mesh -->
+  <polygon points="406,172 432,187 432,217 406,232 380,217 380,187" class="mesh"/>
+  <path d="M406 172 L406 232 M380 187 L432 217 M380 217 L432 187" class="spoke"/>
+  <polygon points="406,184 420,202 406,220 392,202" class="spoke"/>
+
+  <!-- medium mesh -->
+  <polygon points="488,181 506,192 506,213 488,223 470,213 470,192" class="mesh"/>
+  <path d="M488 181 L488 202 M488 202 L506 213 M488 202 L470 213" class="spoke"/>
+
+  <!-- coarse mesh -->
+  <polygon points="560,190 571,196 571,208 560,214 549,208 549,196" class="mesh"/>
+  <path d="M560 190 L560 214" class="spoke"/>
+
+  <text x="406" y="248" class="sans tiny center" font-weight="700" fill="#4A4A3F">near</text>
+  <text x="488" y="248" class="sans tiny center" font-weight="700" fill="#4A4A3F">mid</text>
+  <text x="560" y="248" class="sans tiny center" font-weight="700" fill="#4A4A3F">far</text>
+  <text x="486" y="262" class="sans tiny center">more triangles  →  fewer triangles</text>
+
+  <!-- Two jobs -->
+  <rect x="36" y="284" width="276" height="188" rx="12" class="panel"/>
+  <text x="56" y="311" class="sans group-title">TWO JOBS</text>
+
+  <circle cx="66" cy="340" r="10" class="badge"/>
+  <text x="66" y="340" class="sans badge-num">1</text>
+  <text x="84" y="337" class="sans item-title">Generate</text>
+  <text x="84" y="355" class="sans item-desc">Precompute simpler meshes or a</text>
+  <text x="84" y="370" class="sans item-desc">hierarchy of meshlets, offline.</text>
+
+  <circle cx="66" cy="398" r="10" class="badge"/>
+  <text x="66" y="398" class="sans badge-num">2</text>
+  <text x="84" y="395" class="sans item-title">Select</text>
+  <text x="84" y="413" class="sans item-desc">Each frame, pick the level that fits</text>
+  <text x="84" y="428" class="sans item-desc">the camera and the pixel budget.</text>
+
+  <line x1="56" y1="446" x2="292" y2="446" class="rule"/>
+  <text x="56" y="461" class="sans small" font-weight="700" fill="#4A4A3F">Generate offline. Select every frame.</text>
+
+  <!-- Four failure modes -->
+  <rect x="324" y="284" width="280" height="188" rx="12" class="panel"/>
+  <text x="344" y="311" class="sans group-title">FOUR FAILURE MODES</text>
+
+  <circle cx="349" cy="330" r="3" class="dot"/>
+  <text x="359" y="334" class="sans item-title">Too coarse</text>
+  <text x="359" y="348" class="sans item-desc">silhouettes flatten; shine reveals it</text>
+
+  <circle cx="349" cy="362" r="3" class="dot"/>
+  <text x="359" y="366" class="sans item-title">Popping</text>
+  <text x="359" y="380" class="sans item-desc">patches snap between levels</text>
+
+  <circle cx="349" cy="394" r="3" class="dot"/>
+  <text x="359" y="398" class="sans item-title">Cracks</text>
+  <text x="359" y="412" class="sans item-desc">gaps open between neighboring patches</text>
+
+  <circle cx="349" cy="426" r="3" class="dot"/>
+  <text x="359" y="430" class="sans item-title">Memory</text>
+  <text x="359" y="444" class="sans item-desc">every level adds memory and build time</text>
+
+  <!-- Toolbox -->
+  <rect x="36" y="484" width="568" height="184" rx="12" class="panel"/>
+  <text x="56" y="512" class="sans group-title">THE LOD TOOLBOX</text>
+
+  <rect x="52" y="524" width="262" height="64" rx="9" class="card"/>
+  <text x="68" y="544" class="sans item-title">Discrete LOD</text>
+  <text x="68" y="560" class="sans item-desc">Prebuilt meshes switched by screen size.</text>
+  <text x="68" y="574" class="sans item-desc">Simple and cheap, but can pop.</text>
+
+  <rect x="326" y="524" width="262" height="64" rx="9" class="card"/>
+  <text x="342" y="544" class="sans item-title">Nested / view-dependent</text>
+  <text x="342" y="560" class="sans item-desc">One hierarchy, mixed detail per cluster.</text>
+  <text x="342" y="574" class="sans item-desc">Smooth; needs crack handling.</text>
+
+  <rect x="52" y="596" width="262" height="62" rx="9" class="card"/>
+  <text x="68" y="616" class="sans item-title">Impostors</text>
+  <text x="68" y="632" class="sans item-desc">A far object becomes a textured quad.</text>
+  <text x="68" y="646" class="sans item-desc">Cheap at distance; angle limits.</text>
+
+  <rect x="326" y="596" width="262" height="62" rx="9" class="card"/>
+  <text x="342" y="616" class="sans item-title">HLOD</text>
+  <text x="342" y="632" class="sans item-desc">Merge distant objects into one proxy.</text>
+  <text x="342" y="646" class="sans item-desc">Fewer draw calls; manual authoring.</text>
+
+  <!-- Simplification -->
+  <rect x="36" y="680" width="568" height="94" rx="12" class="panel"/>
+  <text x="56" y="707" class="sans group-title">UNDER THE HOOD: SIMPLIFICATION</text>
+  <text x="56" y="730" class="sans body">Edge collapse merges two vertices. QEM chooses the</text>
+  <text x="56" y="747" class="sans body">cheapest edge and best new vertex position.</text>
+  <text x="56" y="766" class="sans body" font-weight="700" fill="#5E7550">Lock cluster borders so neighbors still meet cleanly.</text>
+
+  <!-- before / after collapse -->
+  <polygon points="496,715 514,701 530,717 513,732" class="mesh"/>
+  <path d="M514 701 L513 732" class="mesh-hi"/>
+  <text x="545" y="721" class="sans item-title center" fill="#7D8471">→</text>
+  <polygon points="562,714 581,700 594,724" class="mesh"/>
+  <text x="513" y="750" class="sans tiny center">before</text>
+  <text x="578" y="750" class="sans tiny center">after</text>
+
+  <!-- Runtime test -->
+  <rect x="36" y="786" width="568" height="72" rx="12" fill="#4A4A3F"/>
+  <text x="56" y="808" class="sans formula-label">THE THESIS'S RUNTIME TEST</text>
+  <text x="56" y="836" class="formula">finalError = error / distance²</text>
+  <line x1="344" y1="801" x2="344" y2="844" stroke="#6E7062" stroke-width="1"/>
+  <text x="358" y="817" class="sans formula-note">Draw a node when its error ≤ T,</text>
+  <text x="358" y="834" class="sans formula-note">but its parent's error is &gt; T.</text>
+
+  <!-- Footer -->
+  <line x1="36" y1="880" x2="604" y2="880" class="rule"/>
+  <text x="36" y="903" class="sans foot-bold">Spend triangles where they change pixels — not where they used to be.</text>
+  <text x="36" y="922" class="sans foot">Sources: Smělý (2025) · Luebke (2001) · Unity · Unreal · Godot · Android · meshoptimizer</text>
+</svg>
