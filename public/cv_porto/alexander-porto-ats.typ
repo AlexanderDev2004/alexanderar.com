@@ -91,7 +91,7 @@
 #v(0.25em)
 #subrole([Game Developer], "Part-time · Remote", true, [Sep 2025 --- Present])
 #v(0.12em)
-#subrole([Game Programmer Intern], "Program internship Campus (Polinema)", false, [Jul 2026 --- Present])
+#subrole([Game Programmer Intern], "Program internship Campus (Polinema)", false, [Jul 2026 --- Dec 2026])
 #v(0.4em)
 
 - Developed gameplay systems and interactive mechanics using Unity and C\#.

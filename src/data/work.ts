@@ -49,7 +49,7 @@ export const works: WorkItem[] = [
         badge: "Program internship Campus (Polinema)",
         badgeStyle: "outline",
         startDate: "Jul 2026",
-        endDate: null,
+        endDate: "Dec 2026",
         mode: "On-site · Internship",
       },
     ],
