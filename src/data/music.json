@@ -198,7 +198,7 @@
   "topArtists": [
     {
       "name": "*LUNA",
-      "playcount": 39,
+      "playcount": 38,
       "url": "https://www.last.fm/music/*LUNA"
     },
     {
@@ -208,7 +208,7 @@
     },
     {
       "name": "YOASOBI",
-      "playcount": 10,
+      "playcount": 9,
       "url": "https://www.last.fm/music/YOASOBI"
     },
     {
@@ -273,12 +273,6 @@
       "playcount": 5
     },
     {
-      "name": "UNDEAD",
-      "artist": "YOASOBI",
-      "url": "https://www.last.fm/music/YOASOBI/_/UNDEAD",
-      "playcount": 5
-    },
-    {
       "name": "Aria (feat. Nenne)",
       "artist": "*LUNA",
       "url": "https://www.last.fm/music/*LUNA/_/Aria+(feat.+Nenne)",
@@ -307,8 +301,14 @@
       "artist": "tuki.",
       "url": "https://www.last.fm/music/tuki./_/%E6%99%A9%E9%A4%90%E6%AD%8C+-+Bansanka",
       "playcount": 4
+    },
+    {
+      "name": "UNDEAD",
+      "artist": "YOASOBI",
+      "url": "https://www.last.fm/music/YOASOBI/_/UNDEAD",
+      "playcount": 4
     }
   ],
-  "fetchedAt": "2026-12-31T23:57:35.278Z",
+  "fetchedAt": "2027-01-02T00:24:38.443Z",
   "source": "rss"
 }
